@@ -58,8 +58,8 @@ La banda e il picco di throughput vanno verificati con il numero reale di spetta
 
 | Situazione attuale ipotizzata | Nuovo live + VOD | Risparmio indicativo |
 |---|---:|---:|
-| StreamingVideoProvider Pro ($99/mese) | circa €23,19 + $5–9/mese | circa €60/mese, prima di costi accessori |
-| StreamingVideoProvider Premium ($399/mese) | circa €23,19 + $26–46/mese per volumi da 4 TB | potenzialmente oltre €300/mese |
+| StreamingVideoProvider Pro ($99/mese) | circa €23,19 + $5–9/mese | circa $64–68/mese (conversione indicativa €1 ≈ $1,10), prima di costi accessori |
+| StreamingVideoProvider Premium ($399/mese) | circa €23,19 + $26–46/mese per volumi da 4 TB | circa $328–348/mese, prima di costi accessori |
 
 Questi confronti non includono il costo dell'hosting WordPress già esistente, dominio, Iubenda, backup, monitoraggio, eventuali add-on e lavoro di gestione. Sono scenari, non risparmi garantiti.
 
