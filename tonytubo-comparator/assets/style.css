@@ -153,3 +153,13 @@ html{scroll-behavior:smooth}
  .bonus-motifs .motif-seven{top:83px;right:64px;font-size:39px}
 }
 @media(prefers-reduced-motion:reduce){.operator-logo-row:before,.bonus-card.visible .motif-ball,.bonus-card.visible .motif-seven{animation:none!important}.bonus-motifs .motif-ball,.bonus-motifs .motif-seven{opacity:1}}
+
+.bonus-motifs .motif-spark{font-size:clamp(20px,3vw,34px);color:#fff3b0;text-shadow:0 0 15px #ffae00,0 0 30px #ff6a00;opacity:0}
+.bonus-motifs .spark-one{top:48px;right:175px}
+.bonus-motifs .spark-two{top:160px;right:75px}
+.bonus-motifs .spark-three{top:45px;right:12px}
+.bonus-card.visible .motif-spark{animation:spark-explode .95s cubic-bezier(.12,.85,.2,1.2) both}
+.bonus-card.visible .spark-one{--sx:-75px;--sy:-52px;animation-delay:.43s}
+.bonus-card.visible .spark-two{--sx:55px;--sy:42px;animation-delay:.49s}
+.bonus-card.visible .spark-three{--sx:65px;--sy:-60px;animation-delay:.55s}
+@keyframes spark-explode{0%{opacity:0;transform:translate(0,0) scale(.05) rotate(0)}35%{opacity:1}100%{opacity:.9;transform:translate(var(--sx),var(--sy)) scale(1.3) rotate(100deg)}}
