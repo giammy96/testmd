@@ -37,13 +37,13 @@ jobs:
         run: |
           mkdir -p reports/history
           DAY="$(date -u +%F)"
-          cp reports/latest.json "reports/history/\${DAY}.json"
-          cp reports/latest.md "reports/history/\${DAY}.md"
+          cp reports/latest.json "reports/history/${DAY}.json"
+          cp reports/latest.md "reports/history/${DAY}.md"
 
       - name: Upload report artifact
         uses: actions/upload-artifact@v4
         with:
-          name: tonytubo-audit-\${{ github.run_number }}
+          name: tonytubo-audit-${{ github.run_number }}
           path: reports/
           retention-days: 30
 
