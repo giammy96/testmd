@@ -39,3 +39,16 @@
 @media(max-width:700px){.brand-logo-img{width:105px;height:42px}}
 
 .community-banner{min-height:34px;background:#141827;border-bottom:1px solid #ffffff18;display:flex;align-items:center;justify-content:center;padding:7px 16px;text-align:center}.community-banner a{font:500 9px var(--mono);letter-spacing:.7px;color:#dfe2eb}.community-banner a span{color:var(--lime);margin-left:8px}
+
+/* Motion polish */
+html{scroll-behavior:smooth}
+.header{transition:background .3s ease,border-color .3s ease}
+.btn-primary,.btn-secondary,.header-cta,.filter,.bonus-link{transition:transform .25s ease,background .25s ease,color .25s ease,border-color .25s ease}
+.btn-primary:hover,.btn-secondary:hover,.header-cta:hover{transform:translateY(-3px)}
+.filter:hover{color:var(--lime);background:#d7ff6210}
+.bonus-card{transform-style:preserve-3d;will-change:transform,opacity}
+.bonus-card:hover{border-color:#ffffff65;box-shadow:0 22px 65px #0005}
+.bonus-card:hover .bonus-watermark{opacity:.15;transition:opacity .35s ease}
+.hero-visual{will-change:transform}
+@media(max-width:700px){.bonus-card{will-change:auto}.hero-visual{will-change:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bonus-card{will-change:auto}}
