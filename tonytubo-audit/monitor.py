@@ -141,8 +141,8 @@ def main():
     fingerprints=[]
     for u in assets:
         r=get(u,300000); body=r.get("body",b"").decode("utf-8","replace").lower()
-        pats={"jQuery":r"jquery","Video.js":r"video\\.js|videojs","Plyr":r"plyr","JW Player":r"jwplayer",
-              "hls.js":r"hls\\.js","Shaka Player":r"shaka-player","Google Analytics":r"google-analytics|gtag\\(",
+        pats={"jQuery":r"jquery","Video.js":r"video\.js|videojs","Plyr":r"plyr","JW Player":r"jwplayer",
+              "hls.js":r"hls\.js","Shaka Player":r"shaka-player","Google Analytics":r"google-analytics|gtag\(",
               "Iubenda":r"iubenda","WebVideoCore":r"webvideocore","StreamingVideoProvider":r"streamingvideoprovider"}
         hits=[k for k,v in pats.items() if re.search(v,body)]
         signals.update(hits)
