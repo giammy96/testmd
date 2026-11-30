@@ -37,3 +37,5 @@
 .brand-logo-img{width:128px;height:48px;object-fit:contain;object-position:left center;background:#fff;border-radius:4px;padding:2px;mix-blend-mode:normal}.brand-domain{font:500 10px var(--mono);color:#a6aabb;margin-left:-7px;align-self:center}
 .footer-brand .brand-logo-img{width:105px;height:38px}
 @media(max-width:700px){.brand-logo-img{width:105px;height:42px}}
+
+.community-banner{min-height:34px;background:#141827;border-bottom:1px solid #ffffff18;display:flex;align-items:center;justify-content:center;padding:7px 16px;text-align:center}.community-banner a{font:500 9px var(--mono);letter-spacing:.7px;color:#dfe2eb}.community-banner a span{color:var(--lime);margin-left:8px}
