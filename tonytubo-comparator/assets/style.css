@@ -52,3 +52,30 @@ html{scroll-behavior:smooth}
 .hero-visual{will-change:transform}
 @media(max-width:700px){.bonus-card{will-change:auto}.hero-visual{will-change:auto}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bonus-card{will-change:auto}}
+
+/* Premium motion layer */
+.scroll-progress{position:fixed;z-index:100;top:0;left:0;right:0;height:2px;pointer-events:none;background:#ffffff12}
+.scroll-progress span{display:block;width:100%;height:100%;background:linear-gradient(90deg,var(--lime),var(--violet));transform:scaleX(0);box-shadow:0 0 14px #d7ff6280}
+.pointer-aura{position:fixed;z-index:15;top:0;left:0;width:310px;height:310px;border-radius:50%;pointer-events:none;opacity:0;transform:translate(-50%,-50%);background:radial-gradient(circle,#d7ff6210 0,#9d83ff0a 28%,transparent 68%);mix-blend-mode:screen;transition:opacity .35s ease}
+.pointer-aura.is-visible{opacity:1}
+.header{transition:height .35s ease,background .35s ease,box-shadow .35s ease}
+.header.is-scrolled{height:68px;background:#090b12f5;box-shadow:0 12px 35px #0004}
+.bonus-card{transform-style:preserve-3d;transition:border-color .3s ease,box-shadow .3s ease}
+.bonus-card:before{background:radial-gradient(260px circle at var(--spot-x,80%) var(--spot-y,10%),var(--card-glow),transparent 72%),linear-gradient(145deg,var(--card-a),var(--card-b))}
+.bonus-card:after{transition:opacity .35s ease;opacity:.65}
+.bonus-card:hover:after{opacity:1}
+.bonus-card:hover .bonus-brand{transform:translate3d(0,-3px,18px);transition:transform .35s ease}
+.bonus-brand{transition:transform .35s ease}
+.bonus-copy{transform:translateZ(12px)}
+.bonus-arrow{transition:transform .35s cubic-bezier(.2,.8,.2,1),background .35s}
+.bonus-card:hover .bonus-arrow{transform:rotate(45deg) scale(1.08);background:var(--card-ink);color:var(--card-b)}
+.filter{position:relative;overflow:hidden}
+.filter:before{content:'';position:absolute;inset:0;background:linear-gradient(110deg,transparent,#ffffff16,transparent);transform:translateX(-120%);transition:transform .55s}
+.filter:hover:before{transform:translateX(120%)}
+.btn-primary{box-shadow:0 0 0 0 #d7ff6230}
+.btn-primary:hover{box-shadow:0 8px 35px #d7ff6230}
+.ticker:before,.ticker:after{content:'';position:absolute;z-index:2;top:0;bottom:0;width:8%;pointer-events:none}
+.ticker:before{left:0;background:linear-gradient(90deg,var(--lime),transparent)}
+.ticker:after{right:0;background:linear-gradient(270deg,var(--lime),transparent)}
+@media(max-width:700px){.pointer-aura{display:none}.header.is-scrolled{height:62px}.bonus-card:hover{box-shadow:none}}
+@media(prefers-reduced-motion:reduce){.pointer-aura{display:none}.scroll-progress{display:none}.header{transition:none}}
