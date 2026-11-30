@@ -33,3 +33,7 @@
 .theme-green{--card-a:#197452;--card-b:#0a3029;--card-glow:#a8ffba44}
 @media(max-width:700px){.source-notice{font-size:8px;padding:8px 14px}.bonus-card{min-height:300px;padding:14px}.bonus-brand{font-size:21px;margin:18px 0 13px}.bonus-copy h3{font-size:16px}.bonus-copy li{font-size:10px}.original-hero{min-height:700px}}
 @media(prefers-reduced-motion:reduce){.bonus-card{opacity:1;transform:none;transition:none}.bonus-motifs span{display:none!important}}
+
+.brand-logo-img{width:128px;height:48px;object-fit:contain;object-position:left center;mix-blend-mode:screen}.brand-domain{font:500 10px var(--mono);color:#a6aabb;margin-left:-7px;align-self:center}
+.footer-brand .brand-logo-img{width:105px;height:38px}
+@media(max-width:700px){.brand-logo-img{width:105px;height:42px}}
