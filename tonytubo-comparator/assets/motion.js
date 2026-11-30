@@ -25,7 +25,6 @@
   gsap.to('.chip-a', { y: -10, duration: 2.1, repeat: -1, yoyo: true, ease: 'sine.inOut' });
   gsap.to('.chip-b', { y: 9, duration: 2.6, repeat: -1, yoyo: true, ease: 'sine.inOut' });
   gsap.to('.hero-glow', { scale: 1.18, opacity: .8, duration: 4.5, repeat: -1, yoyo: true, ease: 'sine.inOut' });
-  gsap.to('.ticker-track', { xPercent: -18, ease: 'none', scrollTrigger: { trigger: '.ticker', start: 'top bottom', end: 'bottom top', scrub: 1 } });
 
   if (window.ScrollTrigger) {
     gsap.from('.section-top > *', { y: 45, opacity: 0, stagger: .18, duration: .9, ease: 'power3.out',
