@@ -1,6 +1,6 @@
 # TonyTubo.it — Comparator
 
-Prototipo indipendente del comparatore italiano TonyTubo.it. Questa cartella è separata dal progetto TonyTubo.tv e non modifica il sito streaming.
+Ricostruzione grafica indipendente del comparatore italiano TonyTubo.it. Questa cartella è separata dal progetto TonyTubo.tv e non modifica il sito streaming.
 
 ## Avvio
 
@@ -12,20 +12,18 @@ python -m http.server 8080
 
 Poi visitare `http://localhost:8080`.
 
-## Stato
+## Contenuti riportati
 
-- Landing page e catalogo responsive.
-- Otto schede bookmaker con identità visive e palette differenti.
-- Loghi tipografici dimostrativi e watermark del marchio.
-- Animazioni di ingresso e oggetti tematici che emergono dalle card allo scroll.
-- Ricerca, filtri per categoria e ordinamento.
-- Animazioni disattivate con `prefers-reduced-motion`.
-- Sezione informativa sul gioco responsabile e avviso 18+.
+- Avviso iniziale relativo ad AdBlock e cookie.
+- Collegamento alla community Telegram, al comparatore .com e alla live Kick.
+- Tutte le 24 offerte presenti nella homepage .it consultata il 30 novembre 2026.
+- Titoli, descrizioni e link di destinazione riportati dal sito.
+- Logo ufficiale Tony Tubo.
+- Ricerca, filtri Sport/Casinò/Poker e ordinamento.
+- Card animate e responsive, con supporto a `prefers-reduced-motion`.
 
-## Dati e limiti
+## Accuratezza e aggiornamento
 
-I contenuti delle card sono dimostrativi: non rappresentano bonus attivi, importi, quote, condizioni o promozioni verificate. Non pubblicare offerte reali finché non sono state controllate su fonti ufficiali e corredate da requisiti, scadenze e condizioni. I marchi appartengono ai rispettivi titolari e sono usati qui solo come riferimenti identificativi.
+I testi e gli importi sono trascritti dalla homepage pubblica consultata; non sono una certificazione che le promozioni siano ancora attive o che tutte le condizioni siano invariate. Prima di pubblicare o usare le offerte, verificare ogni pagina di destinazione e i relativi termini. I collegamenti affiliati mantengono le destinazioni presenti nel sito originale.
 
-## Prossima fase
-
-Collegare un catalogo dati verificato con offerte, requisiti, scadenze, link ufficiali, data di ultimo controllo e note editoriali. Ogni scheda dovrà distinguere chiaramente promozioni attive, scadute e in verifica.
+Il gioco è vietato ai minori di 18 anni e può causare dipendenza patologica.
