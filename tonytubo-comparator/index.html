@@ -1,74 +1,43 @@
 <!doctype html>
 <html lang="it">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090b12">
-  <meta name="description" content="TonyTubo — confronta bookmaker, bonus e promozioni in un'unica esperienza.">
-  <title>TonyTubo — Il comparatore</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./assets/style.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090b12">
+<meta name="description" content="Tony Tubo – Il miglior comparatore d'Italia. I migliori bonus .it.">
+<title>TONY TUBO – Il miglior comparatore d'Italia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./assets/style.css">
 </head>
 <body>
-  <div class="topline"><span class="pulse"></span> TONYTUBO <span class="topline-divider">/</span> BONUS RADAR <span class="topline-right">EDIZIONE ITALIA <b>18+</b></span></div>
-  <header class="header">
-    <a class="brand" href="#"><span class="brand-symbol">T<span>↗</span></span><span>tony<span class="brand-highlight">tubo</span><small>.it</small></span></a>
-    <nav><a class="nav-active" href="#offerte">Offerte</a><a href="#come-funziona">Come funziona</a><a href="#metodo">Il metodo</a></nav>
-    <a class="header-cta" href="#offerte">Esplora i bonus <span>↘</span></a>
-    <button class="menu-toggle" aria-label="Apri menu">☰</button>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="hero-grid"></div><div class="hero-glow"></div>
-      <div class="hero-copy">
-        <div class="eyebrow"><span></span> IL TUO RADAR, TUTTO IN UNO</div>
-        <h1>Il bonus giusto.<br><em>Al momento</em><br>giusto<span class="hero-period">.</span></h1>
-        <p>Orientati tra bookmaker, promozioni e condizioni. Meno schede aperte, più chiarezza prima di scegliere.</p>
-        <div class="hero-actions"><a class="btn-primary" href="#offerte">Scopri i bookmaker <span>↘</span></a><a class="btn-secondary" href="#come-funziona">Come funziona <span>↗</span></a></div>
-        <div class="hero-foot"><span class="mini-bars"><i></i><i></i><i></i><i></i><i></i></span> CONFRONTO CHIARO, SCELTA CONSAPEVOLE</div>
-      </div>
-      <div class="hero-visual" aria-hidden="true">
-        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-        <div class="radar-core"><span class="radar-cross">+</span><b>TT</b><small>RADAR ONLINE</small></div>
-        <span class="orbit-label label-a">QUOTE / BONUS</span><span class="orbit-label label-b">01 — 24</span>
-        <span class="float-chip chip-a">↗ <b>CONFRONTA</b></span><span class="float-chip chip-b">◎ <b>TRASPARENZA</b></span>
-        <span class="radar-spark spark-a">✳</span><span class="radar-spark spark-b">✦</span>
-      </div>
-      <div class="hero-bottom"><span>01 / PANORAMICA</span><span>SCORRI PER ESPLORARE <b>↓</b></span></div>
-    </section>
-
-    <section class="ticker" aria-label="Categorie"><div class="ticker-track"><span>SPORT <b>✳</b></span><span>CASINÒ <b>✳</b></span><span>LIVE <b>✳</b></span><span>POKER <b>✳</b></span><span>OFFERTE <b>✳</b></span><span>SPORT <b>✳</b></span><span>CASINÒ <b>✳</b></span><span>LIVE <b>✳</b></span><span>POKER <b>✳</b></span><span>OFFERTE <b>✳</b></span></div></section>
-
-    <section class="directory section-wrap" id="offerte">
-      <div class="section-top"><div><div class="eyebrow"><span></span> IL MAGAZZINO DELLE OPPORTUNITÀ</div><h2>Trova il tuo<br><em>prossimo match.</em></h2></div><div class="section-note">Un catalogo da esplorare.<br><b>Filtra, confronta, approfondisci.</b></div></div>
-      <div class="filter-panel">
-        <label class="search-field"><span>⌕</span><input id="search" type="search" placeholder="Cerca un bookmaker..." autocomplete="off"></label>
-        <div class="filter-tabs" role="group" aria-label="Filtra categoria"><button class="filter active" data-filter="tutti">Tutti <small>08</small></button><button class="filter" data-filter="sport">Sport</button><button class="filter" data-filter="casino">Casinò</button><button class="filter" data-filter="poker">Poker</button></div>
-        <label class="sort-field"><span>ORDINA</span><select id="sort"><option value="az">Nome A–Z</option><option value="za">Nome Z–A</option></select></label>
-      </div>
-      <div class="results-line"><span><b id="result-count">08</b> OPERATORI NEL RADAR</span><span class="demo-label"><i></i> ANTEPRIMA GRAFICA · DATI DIMOSTRATIVI</span></div>
-      <div class="bookmaker-grid" id="bookmaker-grid">
-        <article class="book-card card-sisal" data-name="Sisal" data-category="sport casino" data-index="1"><div class="card-top"><span class="card-index">01 / SPORT</span><span class="card-arrow">↗</span></div><div class="brand-watermark">SISAL</div><div class="brand-logo sisal-logo">SISAL<span>★</span></div><div class="card-content"><span class="card-kicker">GIOCA CON STILE</span><h3>Sisal</h3><p>Sport, intrattenimento e un mondo di possibilità.</p><div class="card-bottom"><span>SPORT · CASINÒ</span><span class="card-open">ESPLORA ↗</span></div></div><div class="emerge"><span class="ball">⚽</span><span class="star">✦</span><span class="ticket">✳</span></div></article>
-        <article class="book-card card-betsson" data-name="Betsson" data-category="sport" data-index="2"><div class="card-top"><span class="card-index">02 / SPORT</span><span class="card-arrow">↗</span></div><div class="brand-watermark">BETSSON</div><div class="brand-logo betsson-logo">BETSSON<span>®</span></div><div class="card-content"><span class="card-kicker">PASSIONE IN CAMPO</span><h3>Betsson</h3><p>Un'identità sportiva dal carattere deciso.</p><div class="card-bottom"><span>SPORT</span><span class="card-open">ESPLORA ↗</span></div></div><div class="emerge"><span class="ball">⚽</span><span class="ball small-ball">🏀</span><span class="spark">✳</span></div></article>
-        <article class="book-card card-star" data-name="StarCasinò" data-category="casino" data-index="3"><div class="card-top"><span class="card-index">03 / CASINÒ</span><span class="card-arrow">↗</span></div><div class="brand-watermark">STAR</div><div class="brand-logo star-logo">★ <b>STAR</b><small>CASINÒ</small></div><div class="card-content"><span class="card-kicker">ACCENDI LA NOTTE</span><h3>StarCasinò</h3><p>Atmosfera luminosa e universo casino.</p><div class="card-bottom"><span>CASINÒ</span><span class="card-open">ESPLORA ↗</span></div></div><div class="emerge"><span class="seven">7</span><span class="seven second-seven">7</span><span class="seven third-seven">7</span><span class="coin">✦</span></div></article>
-        <article class="book-card card-gold" data-name="GoldBet" data-category="sport casino" data-index="4"><div class="card-top"><span class="card-index">04 / MULTI</span><span class="card-arrow">↗</span></div><div class="brand-watermark">GOLDBET</div><div class="brand-logo gold-logo">GOLD<span>BET</span></div><div class="card-content"><span class="card-kicker">ENERGIA IN MOVIMENTO</span><h3>GoldBet</h3><p>Una presenza forte tra sport e gaming.</p><div class="card-bottom"><span>SPORT · CASINÒ</span><span class="card-open">ESPLORA ↗</span></div></div><div class="emerge"><span class="medal">✹</span><span class="coin">◉</span><span class="coin coin-two">✦</span></div></article>
-        <article class="book-card card-euro" data-name="Eurobet" data-category="sport" data-index="5"><div class="card-top"><span class="card-index">05 / SPORT</span><span class="card-arrow">↗</span></div><div class="brand-watermark">EUROBET</div><div class="brand-logo euro-logo">euro<span>bet</span></div><div class="card-content"><span class="card-kicker">IL GIOCO DELLA PARTITA</span><h3>Eurobet</h3><p>Un classico del panorama sportivo.</p><div class="card-bottom"><span>SPORT</span><span class="card-open">ESPLORA ↗</span></div></div><div class="emerge"><span class="ball">⚽</span><span class="whistle">◉</span><span class="flag">⚑</span></div></article>
-        <article class="book-card card-lottomatica" data-name="Lottomatica" data-category="casino sport" data-index="6"><div class="card-top"><span class="card-index">06 / MULTI</span><span class="card-arrow">↗</span></div><div class="brand-watermark">LOTTO</div><div class="brand-logo lotto-logo">L<span>◉</span>TTOMATICA</div><div class="card-content"><span class="card-kicker">IL PIACERE DI SCEGLIERE</span><h3>Lottomatica</h3><p>Un ecosistema di gioco e intrattenimento.</p><div class="card-bottom"><span>SPORT · CASINÒ</span><span class="card-open">ESPLORA ↗</span></div></div><div class="emerge"><span class="dice">⚄</span><span class="dice dice-two">⚂</span><span class="confetti">✧</span></div></article>
-        <article class="book-card card-william" data-name="William Hill" data-category="sport" data-index="7"><div class="card-top"><span class="card-index">07 / SPORT</span><span class="card-arrow">↗</span></div><div class="brand-watermark">WILLIAM</div><div class="brand-logo william-logo">WILLIAM<span>HILL</span></div><div class="card-content"><span class="card-kicker">TRADIZIONE SPORTIVA</span><h3>William Hill</h3><p>Una firma storica nel mondo delle scommesse.</p><div class="card-bottom"><span>SPORT</span><span class="card-open">ESPLORA ↗</span></div></div><div class="emerge"><span class="horse">♞</span><span class="ball">⚽</span><span class="spark">✦</span></div></article>
-        <article class="book-card card-poker" data-name="PokerStars" data-category="poker casino" data-index="8"><div class="card-top"><span class="card-index">08 / POKER</span><span class="card-arrow">↗</span></div><div class="brand-watermark">POKER</div><div class="brand-logo poker-logo">POKER<span>★</span>STARS</div><div class="card-content"><span class="card-kicker">LA TUA PROSSIMA MOSSA</span><h3>PokerStars</h3><p>Carte, strategia e universo poker.</p><div class="card-bottom"><span>POKER · CASINÒ</span><span class="card-open">ESPLORA ↗</span></div></div><div class="emerge"><span class="suit">♠</span><span class="suit red-suit">♥</span><span class="suit">♦</span><span class="suit">♣</span></div></article>
-      </div>
-      <div class="empty-results" id="empty-results" hidden>Nessun operatore trovato. Prova un'altra ricerca.</div>
-      <p class="catalog-disclaimer">I marchi sono riportati a scopo identificativo. Questa è un'anteprima dell'interfaccia: bonus, condizioni e disponibilità non sono ancora collegati a dati verificati.</p>
-    </section>
-
-    <section class="how section-wrap" id="come-funziona"><div class="how-heading"><div class="eyebrow"><span></span> NIENTE GIRI DI PAROLE</div><h2>Tre passi.<br><em>Più consapevolezza.</em></h2></div><div class="steps"><article><span>01</span><div class="step-icon">⌕</div><h3>Esplora</h3><p>Trova gli operatori e le categorie che ti interessano.</p></article><article><span>02</span><div class="step-icon">⇄</div><h3>Confronta</h3><p>Leggi le condizioni complete, non soltanto il titolo dell'offerta.</p></article><article><span>03</span><div class="step-icon">↗</div><h3>Decidi</h3><p>Valuta con calma. Nessuna fretta, nessuna promessa facile.</p></article></div></section>
-
-    <section class="responsible" id="metodo"><div class="responsible-mark">18<span>+</span></div><div><div class="eyebrow">IL GIOCO DEVE RESTARE UN GIOCO</div><h2>Informarsi è la<br><em>prima scelta.</em></h2><p>Le offerte possono avere requisiti, limiti e scadenze. Leggi sempre i termini sul sito ufficiale dell'operatore. Il gioco è vietato ai minori di 18 anni e può causare dipendenza patologica.</p></div><a href="https://www.adm.gov.it/" target="_blank" rel="noopener">ADM <span>↗</span></a></section>
-  </main>
-  <footer><a class="brand footer-brand" href="#"><span class="brand-symbol">T<span>↗</span></span><span>tony<span class="brand-highlight">tubo</span><small>.it</small></span></a><span>COMPARATORE INDIPENDENTE · ITALIA</span><span>© TONYTUBO <b>2026</b></span></footer>
-  <script src="./assets/app.js"></script>
-</body>
-</html>
+<div class="source-notice">RIcordati di disabilitare ADBLOCK ed abilitare i COOKIES per usufruire correttamente di tutti i BONUS!</div>
+<header class="header">
+<a class="brand" href="./" aria-label="Tony Tubo"><span class="brand-symbol">T<span>↗</span></span><span>TONY<span class="brand-highlight">TUBO</span><small>.it</small></span></a>
+<nav><a class="nav-active" href="#bonus">I migliori bonus .it</a><a href="https://t.me/" target="_blank" rel="noopener">Community</a></nav>
+<a class="header-cta" href="https://tonytubo-1.com/" target="_blank" rel="noopener">COMPARATORE .COM – NO AAMS <span>↗</span></a>
+<button class="menu-toggle" aria-label="Apri menu">☰</button>
+</header>
+<main>
+<section class="hero original-hero">
+<div class="hero-grid"></div><div class="hero-glow"></div>
+<div class="hero-copy"><div class="eyebrow"><span></span> TONY TUBO</div>
+<h1>Il miglior<br><em>comparatore</em><br>d'Italia<span class="hero-period">.</span></h1>
+<p>Confronta le offerte e scopri i bonus disponibili sui siti .it.</p>
+<div class="hero-actions"><a class="btn-primary" href="#bonus">I migliori bonus .it <span>↘</span></a><a class="btn-secondary" href="https://t.me/" target="_blank" rel="noopener">Unisciti alla community <span>↗</span></a></div>
+<div class="hero-foot"><span class="mini-bars"><i></i><i></i><i></i><i></i><i></i></span> TONY TUBO · COMPARATORE .IT</div>
+</div>
+<div class="hero-visual" aria-hidden="true"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="radar-core"><span class="radar-cross">+</span><b>TT</b><small>TONY TUBO</small></div><span class="orbit-label label-a">I MIGLIORI BONUS</span><span class="orbit-label label-b">.IT / 18+</span><span class="float-chip chip-a">↗ <b>COMPARA</b></span><span class="float-chip chip-b">◎ <b>SCOPRI</b></span><span class="radar-spark spark-a">✳</span><span class="radar-spark spark-b">✦</span></div>
+<div class="hero-bottom"><span>TONY TUBO</span><span>SCORRI PER LE OFFERTE <b>↓</b></span></div>
+</section>
+<section class="ticker" aria-label="Tony Tubo"><div class="ticker-track"><span>TONY TUBO <b>✳</b></span><span>I MIGLIORI BONUS .IT <b>✳</b></span><span>COMPARATORE <b>✳</b></span><span>TONY TUBO <b>✳</b></span><span>I MIGLIORI BONUS .IT <b>✳</b></span><span>COMPARATORE <b>✳</b></span></div></section>
+<section class="directory section-wrap" id="bonus">
+<div class="section-top"><div><div class="eyebrow"><span></span> TONY TUBO</div><h2>I MIGLIORI<br><em>BONUS .IT</em></h2></div><div class="section-note">Le offerte pubblicate su TonyTubo.it.<br><b>Seleziona “Scopri di più” per visitare il sito dell'operatore.</b></div></div>
+<div class="filter-panel"><label class="search-field"><span>⌕</span><input id="search" type="search" placeholder="Cerca un bonus o un operatore..." autocomplete="off"></label><div class="filter-tabs" role="group" aria-label="Filtra offerte"><button class="filter active" data-filter="tutti">Tutti <small>24</small></button><button class="filter" data-filter="sport">Sport</button><button class="filter" data-filter="casino">Casinò</button><button class="filter" data-filter="poker">Poker</button></div><label class="sort-field"><span>ORDINA</span><select id="sort"><option value="original">Ordine sito</option><option value="az">Nome A–Z</option><option value="za">Nome Z–A</option></select></label></div>
+<div class="results-line"><span><b id="result-count">24</b> OFFERTE PUBBLICATE</span><span class="demo-label"><i></i> CONTENUTI RIPORTATI DA TONYTUBO.IT</span></div>
+<div class="bookmaker-grid" id="bookmaker-grid" aria-live="polite"></div><div class="empty-results" id="empty-results" hidden>Nessuna offerta trovata.</div>
+<p class="catalog-disclaimer">Le offerte e le relative condizioni possono cambiare. Prima di aderire, verifica sempre termini, requisiti e disponibilità sul sito ufficiale dell'operatore. Il gioco è vietato ai minori di 18 anni e può causare dipendenza patologica.</p>
+</section>
+</main>
+<section class="responsible"><div class="responsible-mark">18<span>+</span></div><div><div class="eyebrow">INFORMAZIONE</div><h2>Il gioco è vietato ai minori di 18 anni.</h2><p>Il gioco può causare dipendenza patologica. Gioca responsabilmente. Probabilità di vincita sul sito ADM.</p></div><a href="https://www.adm.gov.it/" target="_blank" rel="noopener">ADM <span>↗</span></a></section>
+<footer><a class="brand footer-brand" href="./"><span class="brand-symbol">T<span>↗</span></span><span>TONY<span class="brand-highlight">TUBO</span><small>.it</small></span></a><a href="https://kick.com/" target="_blank" rel="noopener">▶️ PREMI QUI PER VEDERMI GIOCARE IN LIVE ORA ↗</a><span>© TONY TUBO</span></footer>
+<script src="./assets/app.js"></script>
+</body></html>
