@@ -11,7 +11,7 @@ import requests
 BASE = "https://tonytubo.tv/"
 HOST = urlparse(BASE).hostname
 OUT = Path("reports")
-MAX_PAGES, MAX_ASSETS, TIMEOUT = 35, 18, 20
+MAX_PAGES, MAX_ASSETS, TIMEOUT = 18, 10, 12
 S = requests.Session()
 S.headers.update({"User-Agent": "TonyTuboPublicAudit/1.0 (+https://github.com/giammy96/testmd)"})
 
