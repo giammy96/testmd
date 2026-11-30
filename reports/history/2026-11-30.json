@@ -1,0 +1,1269 @@
+{
+  "generated_at": "2026-11-30T21:35:32.924496+00:00",
+  "target": "https://tonytubo.tv/",
+  "scope": "Public unauthenticated pages/assets only. No login, private endpoints or video downloads.",
+  "network": {
+    "dns": {
+      "addresses": [
+        "104.21.35.138",
+        "172.67.175.93",
+        "2606:4700:3031::ac43:af5d",
+        "2606:4700:3037::6815:238a"
+      ]
+    },
+    "tls": {
+      "version": "TLSv1.3",
+      "issuer": {
+        "countryName": "US",
+        "organizationName": "Let's Encrypt",
+        "commonName": "YE1"
+      },
+      "not_after": "Jan 26 09:18:37 2027 GMT"
+    }
+  },
+  "pages_scanned": 8,
+  "pages": [
+    {
+      "requested_url": "https://tonytubo.tv/",
+      "url": "https://tonytubo.tv/",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=UTF-8",
+        "cf-ray": "a62cfb87681d6969-DFW",
+        "server": "cloudflare"
+      },
+      "bytes_read": 248297,
+      "truncated": false,
+      "error": null,
+      "title": "Tony Tubo TV | WEB TV Streaming – Tony Tubo TV | WEB TV Streaming",
+      "meta": [
+        {
+          "name": null,
+          "property": null,
+          "content": null
+        },
+        {
+          "name": "viewport",
+          "property": null,
+          "content": "width=device-width, initial-scale=1, maximum-scale=1"
+        },
+        {
+          "name": "robots",
+          "property": null,
+          "content": "max-image-preview:large"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "WordPress 7.1.5"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "Redux 4.5.19"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "Site Kit by Google 1.192.0"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "Elementor 4.4.2; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap"
+        },
+        {
+          "name": "msapplication-TileImage",
+          "property": null,
+          "content": "https://tonytubo.tv/wp-content/uploads/2026/05/cropped-avatar-tv-270x270.png"
+        }
+      ],
+      "text_excerpt": "Tony Tubo TV | WEB TV Streaming – Tony Tubo TV | WEB TV Streaming img:is([sizes=auto i],[sizes^=\"auto,\" i]){contain-intrinsic-size:3000px 1500px}\n/*# sourceURL=wp-img-auto-sizes-contain-inline-css */ img.wp-smiley, img.emoji {\n\t\tdisplay: inline !important;\n\t\tborder: none !important;\n\t\tbox-shadow: none !important;\n\t\theight: 1em !important;\n\t\twidth: 1em !important;\n\t\tmargin: 0 0.07em !important;\n\t\tvertical-align: -0.1em !important;\n\t\tbackground: none !important;\n\t\tpadding: 0 !important;\n\t}\n/*# sourceURL=wp-emoji-styles-inline-css */ /*! This file is auto-generated */\n.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}\n/*# sourceURL=/wp-includes/css/classic-themes.min.css */ ( function( w, d, s, l, i ) {\n\t\t\t\tw[l] = w[l] || [];\n\t\t\t\tw[l].push( {'gtm.start': new Date().getTime(), event: 'gtm.js'} );\n\t\t\t\tvar f = d.getElementsByTagName( s )[0],\n\t\t\t\t\tj = d.createElement( s ), dl = l != 'dataLayer' ? '&l=' + l : '';\n\t\t\t\tj.async = true;\n\t\t\t\tj.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;\n\t\t\t\tf.parentNode.insertBefore( j, f );\n\t\t\t} )( window, document, 'script', 'dataLayer', 'GTM-MN2L8NN6' ); .beeteam368-searchbox {\n    display: none;\n}\n\n.beeteam368-bt-ft-img {\n    display",
+      "iframes": [
+        "https://www.googletagmanager.com/ns.html?id=GTM-MN2L8NN6",
+        "https://chat.webvideocore.net/index.html?room=5mcea6p57ksg",
+        "https://chat.webvideocore.net/index.html?room=5mcea6p57ksg"
+      ],
+      "scripts": [
+        "https://embeds.iubenda.com/widgets/c901c013-6694-4191-acbf-4060ec265f11.js",
+        "https://tonytubo.tv/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://tonytubo.tv/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/btwes.js?ver=1.0.0",
+        "https://www.googletagmanager.com/gtag/js?id=GT-MR2R8S7C",
+        "https://play.webvideocore.net/js/dplayer.js",
+        "https://tonytubo.tv/wp-content/plugins/iubenda-cookie-law-solution/assets/js/frontend.js?ver=3.13.8",
+        "https://tonytubo.tv/wp-content/plugins/theme-my-login/assets/scripts/theme-my-login.min.js?ver=7.3.1",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/overlay-scrollbars/OverlayScrollbars.min.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/js.cookie.min.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/main.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/video/assets/player.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/inc/pro-player/assets/pro-player.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/inc/mega-menu/assets/mega-menu.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/wp-statistics/assets/js/tracker.js?ver=14.17.1",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.4.2",
+        "https://tonytubo.tv/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/elementor/assets/slider/slider.js?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/elementor/assets/block/block.js?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/assets/front-end/pagination/pagination.min.js?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/elementor/assets/block-pro/block-pro.js?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/elementor/assets/slider-pro/slider-pro.js?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-content-events-90bacb156ab34fa090db.js",
+        "https://cdn.iubenda.com/cons/iubenda_cons.js?ver=3.13.8",
+        "https://tonytubo.tv/wp-content/plugins/iubenda-cookie-law-solution/assets/js/cons.js?ver=3.13.8",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/js/maps/eventon_gen_maps_none.js?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/js/eventon_functions.js?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/js/lib/jquery.easing.1.3.js?ver=1.0",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/js/lib/handlebars.js?ver=5.1.2",
+        "https://meet.jit.si/external_api.js?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/js/lib/jquery.mobile.min.js?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/js/lib/moment.min.js?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/js/lib/moment_timezone_min.js?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/js/lib/jquery.mousewheel.min.js?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/js/eventon_script.js?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/unlimited-elements-for-elementor/assets_libraries/unitegallery/js/unitegallery.min.js?ver=2.0.28",
+        "https://tonytubo.tv/wp-content/uploads/ac_assets/age-verification/ue-age-verification.js?ver=2.0.28",
+        "https://tonytubo.tv/wp-content/plugins/eventon-daily-view/assets/jquery.mousewheel.min.js?ver=2.1.12",
+        "https://tonytubo.tv/wp-content/plugins/eventon-daily-view/assets/dv_script.js?ver=2.1.12"
+      ],
+      "stylesheets": [
+        "https://tonytubo.tv/wp-includes/css/dashicons.min.css?ver=7.1.5",
+        "https://tonytubo.tv/wp-content/plugins/theme-my-login/assets/styles/theme-my-login.min.css?ver=7.3.1",
+        "https://tonytubo.tv/wp-content/plugins/wp-pagenavi/css/wp-pagenavi.css?ver=3.0.1",
+        "https://tonytubo.tv/wp-content/themes/vidmov/style.css?ver=7.1.5",
+        "https://fonts.googleapis.com/css2?family=Play:wght@400;700&&ver=1.0.0#038;display=swap",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/font-awesome/css/all.min.css?ver=5.15.4",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/overlay-scrollbars/OverlayScrollbars.min.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov-child/style.css?ver=7.1.5",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/header/h-alyssa.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/header/sticky-menu/sticky-menu.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/video/assets/player.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/audio/assets/player.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/cast/assets/cast-variant.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/inc/mycred-sell-content/assets/mycred-sell-content.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/header/mega-menu/mega-menu.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/btwes.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/dark-version.css?ver=1.0.0",
+        "https://fonts.googleapis.com/css?family=Noto+Sans:400,400italic,700|Poppins:700,800,900&subset=latin%2Clatin-ext&ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/css/eventon_styles.css?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/fonts/all.css?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/css/eventon_dynamic_styles.css?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventon-daily-view/assets/dv_styles.css?ver=7.1.5",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/uploads/elementor/css/post-7.css?ver=1796051265",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/elementor/assets/block/block.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/elementor/assets/slider/slider.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/elementor/assets/player/player.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/assets/front-end/pagination/pagination.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/elementor/assets/block-pro/block-pro.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/elementor/assets/slider-pro/slider-pro.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/swiper-slider/swiper-bundle.min.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/css/widget-spacer.min.css?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/uploads/elementor/css/post-3003.css?ver=1796051409",
+        "https://tonytubo.tv/wp-content/uploads/elementor/css/base-desktop.css?ver=6b0d9141989d7",
+        "https://tonytubo.tv/wp-content/uploads/elementor/css/local-3003-frontend-desktop.css?ver=6b0d91d1f1c03",
+        "https://tonytubo.tv/wp-content/uploads/elementor/css/base-mobile.css?ver=6b0d9141989d7",
+        "https://fonts.googleapis.com/css?family=Roboto:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+        "https://fonts.googleapis.com/css?family=Roboto+Slab:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+        "https://tonytubo.tv/wp-content/plugins/unlimited-elements-for-elementor/assets_libraries/unitegallery/css/unite-gallery.css",
+        "https://tonytubo.tv/wp-content/themes/vidmov/footer.css?ver=1.0.0"
+      ],
+      "media": []
+    },
+    {
+      "requested_url": "https://tonytubo.tv/video-ondemand",
+      "url": "https://tonytubo.tv/video-ondemand/",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=UTF-8",
+        "cf-ray": "a62cfb95e9e86969-DFW",
+        "server": "cloudflare"
+      },
+      "bytes_read": 223840,
+      "truncated": false,
+      "error": null,
+      "title": "Video OnDemand – Tony Tubo TV | WEB TV Streaming",
+      "meta": [
+        {
+          "name": null,
+          "property": null,
+          "content": null
+        },
+        {
+          "name": "viewport",
+          "property": null,
+          "content": "width=device-width, initial-scale=1, maximum-scale=1"
+        },
+        {
+          "name": "robots",
+          "property": null,
+          "content": "max-image-preview:large"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "WordPress 7.1.5"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "Redux 4.5.19"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "Site Kit by Google 1.192.0"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "Elementor 4.4.2; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap"
+        },
+        {
+          "name": "msapplication-TileImage",
+          "property": null,
+          "content": "https://tonytubo.tv/wp-content/uploads/2026/05/cropped-avatar-tv-270x270.png"
+        }
+      ],
+      "text_excerpt": "Video OnDemand – Tony Tubo TV | WEB TV Streaming img:is([sizes=auto i],[sizes^=\"auto,\" i]){contain-intrinsic-size:3000px 1500px}\n/*# sourceURL=wp-img-auto-sizes-contain-inline-css */ img.wp-smiley, img.emoji {\n\t\tdisplay: inline !important;\n\t\tborder: none !important;\n\t\tbox-shadow: none !important;\n\t\theight: 1em !important;\n\t\twidth: 1em !important;\n\t\tmargin: 0 0.07em !important;\n\t\tvertical-align: -0.1em !important;\n\t\tbackground: none !important;\n\t\tpadding: 0 !important;\n\t}\n/*# sourceURL=wp-emoji-styles-inline-css */ /*! This file is auto-generated */\n.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}\n/*# sourceURL=/wp-includes/css/classic-themes.min.css */ ( function( w, d, s, l, i ) {\n\t\t\t\tw[l] = w[l] || [];\n\t\t\t\tw[l].push( {'gtm.start': new Date().getTime(), event: 'gtm.js'} );\n\t\t\t\tvar f = d.getElementsByTagName( s )[0],\n\t\t\t\t\tj = d.createElement( s ), dl = l != 'dataLayer' ? '&l=' + l : '';\n\t\t\t\tj.async = true;\n\t\t\t\tj.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;\n\t\t\t\tf.parentNode.insertBefore( j, f );\n\t\t\t} )( window, document, 'script', 'dataLayer', 'GTM-MN2L8NN6' ); .beeteam368-searchbox {\n    display: none;\n}\n\n.beeteam368-bt-ft-img {\n    display: none;\n}\n\n.beete",
+      "iframes": [
+        "https://www.googletagmanager.com/ns.html?id=GTM-MN2L8NN6"
+      ],
+      "scripts": [
+        "https://embeds.iubenda.com/widgets/c901c013-6694-4191-acbf-4060ec265f11.js",
+        "https://tonytubo.tv/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://tonytubo.tv/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/btwes.js?ver=1.0.0",
+        "https://www.googletagmanager.com/gtag/js?id=GT-MR2R8S7C",
+        "https://tonytubo.tv/wp-content/plugins/iubenda-cookie-law-solution/assets/js/frontend.js?ver=3.13.8",
+        "https://tonytubo.tv/wp-content/plugins/theme-my-login/assets/scripts/theme-my-login.min.js?ver=7.3.1",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/overlay-scrollbars/OverlayScrollbars.min.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/js.cookie.min.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/main.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/video/assets/player.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/inc/pro-player/assets/pro-player.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/inc/mega-menu/assets/mega-menu.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/wp-statistics/assets/js/tracker.js?ver=14.17.1",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.4.2",
+        "https://tonytubo.tv/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/elementor/assets/block/block.js?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/assets/front-end/pagination/pagination.min.js?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/elementor/assets/block-pro/block-pro.js?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/elementor/assets/slider/slider.js?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/elementor/assets/slider-pro/slider-pro.js?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-content-events-90bacb156ab34fa090db.js",
+        "https://cdn.iubenda.com/cons/iubenda_cons.js?ver=3.13.8",
+        "https://tonytubo.tv/wp-content/plugins/iubenda-cookie-law-solution/assets/js/cons.js?ver=3.13.8",
+        "https://tonytubo.tv/wp-content/plugins/unlimited-elements-for-elementor/assets_libraries/unitegallery/js/unitegallery.min.js?ver=2.0.28",
+        "https://tonytubo.tv/wp-content/uploads/ac_assets/age-verification/ue-age-verification.js?ver=2.0.28"
+      ],
+      "stylesheets": [
+        "https://tonytubo.tv/wp-includes/css/dashicons.min.css?ver=7.1.5",
+        "https://tonytubo.tv/wp-content/plugins/theme-my-login/assets/styles/theme-my-login.min.css?ver=7.3.1",
+        "https://tonytubo.tv/wp-content/plugins/wp-pagenavi/css/wp-pagenavi.css?ver=3.0.1",
+        "https://tonytubo.tv/wp-content/themes/vidmov/style.css?ver=7.1.5",
+        "https://fonts.googleapis.com/css2?family=Play:wght@400;700&&ver=1.0.0#038;display=swap",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/font-awesome/css/all.min.css?ver=5.15.4",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/overlay-scrollbars/OverlayScrollbars.min.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov-child/style.css?ver=7.1.5",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/header/h-alyssa.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/header/sticky-menu/sticky-menu.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/video/assets/player.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/audio/assets/player.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/cast/assets/cast-variant.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/inc/mycred-sell-content/assets/mycred-sell-content.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/header/mega-menu/mega-menu.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/btwes.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/dark-version.css?ver=1.0.0",
+        "https://fonts.googleapis.com/css?family=Noto+Sans:400,400italic,700|Poppins:700,800,900&subset=latin%2Clatin-ext&ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/css/eventon_styles.css?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/fonts/all.css?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/css/eventon_dynamic_styles.css?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventon-daily-view/assets/dv_styles.css?ver=7.1.5",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/uploads/elementor/css/post-7.css?ver=1796051265",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/elementor/assets/block/block.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/elementor/assets/slider/slider.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/elementor/assets/player/player.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/assets/front-end/pagination/pagination.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/elementor/assets/block-pro/block-pro.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/elementor/assets/slider-pro/slider-pro.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/swiper-slider/swiper-bundle.min.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/uploads/elementor/css/post-4034.css?ver=1796051505",
+        "https://tonytubo.tv/wp-content/uploads/elementor/css/base-desktop.css?ver=6b0d9141989d7",
+        "https://tonytubo.tv/wp-content/uploads/elementor/css/base-mobile.css?ver=6b0d9141989d7",
+        "https://fonts.googleapis.com/css?family=Roboto:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+        "https://fonts.googleapis.com/css?family=Roboto+Slab:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+        "https://tonytubo.tv/wp-content/plugins/unlimited-elements-for-elementor/assets_libraries/unitegallery/css/unite-gallery.css",
+        "https://tonytubo.tv/wp-content/themes/vidmov/footer.css?ver=1.0.0"
+      ],
+      "media": []
+    },
+    {
+      "requested_url": "https://tonytubo.tv/schedule-program",
+      "url": "https://tonytubo.tv/schedule-program/",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=UTF-8",
+        "cf-ray": "a62cfba1cbf66969-DFW",
+        "server": "cloudflare"
+      },
+      "bytes_read": 82145,
+      "truncated": false,
+      "error": null,
+      "title": "Schedule Program – Tony Tubo TV | WEB TV Streaming",
+      "meta": [
+        {
+          "name": null,
+          "property": null,
+          "content": null
+        },
+        {
+          "name": "viewport",
+          "property": null,
+          "content": "width=device-width, initial-scale=1, maximum-scale=1"
+        },
+        {
+          "name": "robots",
+          "property": null,
+          "content": "max-image-preview:large"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "WordPress 7.1.5"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "Redux 4.5.19"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "Site Kit by Google 1.192.0"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "Elementor 4.4.2; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap"
+        },
+        {
+          "name": "msapplication-TileImage",
+          "property": null,
+          "content": "https://tonytubo.tv/wp-content/uploads/2026/05/cropped-avatar-tv-270x270.png"
+        }
+      ],
+      "text_excerpt": "Schedule Program – Tony Tubo TV | WEB TV Streaming img:is([sizes=auto i],[sizes^=\"auto,\" i]){contain-intrinsic-size:3000px 1500px}\n/*# sourceURL=wp-img-auto-sizes-contain-inline-css */ img.wp-smiley, img.emoji {\n\t\tdisplay: inline !important;\n\t\tborder: none !important;\n\t\tbox-shadow: none !important;\n\t\theight: 1em !important;\n\t\twidth: 1em !important;\n\t\tmargin: 0 0.07em !important;\n\t\tvertical-align: -0.1em !important;\n\t\tbackground: none !important;\n\t\tpadding: 0 !important;\n\t}\n/*# sourceURL=wp-emoji-styles-inline-css */ /*! This file is auto-generated */\n.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}\n/*# sourceURL=/wp-includes/css/classic-themes.min.css */ ( function( w, d, s, l, i ) {\n\t\t\t\tw[l] = w[l] || [];\n\t\t\t\tw[l].push( {'gtm.start': new Date().getTime(), event: 'gtm.js'} );\n\t\t\t\tvar f = d.getElementsByTagName( s )[0],\n\t\t\t\t\tj = d.createElement( s ), dl = l != 'dataLayer' ? '&l=' + l : '';\n\t\t\t\tj.async = true;\n\t\t\t\tj.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;\n\t\t\t\tf.parentNode.insertBefore( j, f );\n\t\t\t} )( window, document, 'script', 'dataLayer', 'GTM-MN2L8NN6' ); .beeteam368-searchbox {\n    display: none;\n}\n\n.beeteam368-bt-ft-img {\n    display: none;\n}\n\n.bee",
+      "iframes": [
+        "https://www.googletagmanager.com/ns.html?id=GTM-MN2L8NN6"
+      ],
+      "scripts": [
+        "https://embeds.iubenda.com/widgets/c901c013-6694-4191-acbf-4060ec265f11.js",
+        "https://tonytubo.tv/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://tonytubo.tv/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/btwes.js?ver=1.0.0",
+        "https://www.googletagmanager.com/gtag/js?id=GT-MR2R8S7C",
+        "https://tonytubo.tv/wp-content/plugins/iubenda-cookie-law-solution/assets/js/frontend.js?ver=3.13.8",
+        "https://tonytubo.tv/wp-content/plugins/theme-my-login/assets/scripts/theme-my-login.min.js?ver=7.3.1",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/overlay-scrollbars/OverlayScrollbars.min.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/js.cookie.min.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/main.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/video/assets/player.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/inc/pro-player/assets/pro-player.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/inc/mega-menu/assets/mega-menu.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/wp-statistics/assets/js/tracker.js?ver=14.17.1",
+        "https://tonytubo.tv/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-content-events-90bacb156ab34fa090db.js",
+        "https://cdn.iubenda.com/cons/iubenda_cons.js?ver=3.13.8",
+        "https://tonytubo.tv/wp-content/plugins/iubenda-cookie-law-solution/assets/js/cons.js?ver=3.13.8",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/js/maps/eventon_gen_maps_none.js?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/js/eventon_functions.js?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/js/lib/jquery.easing.1.3.js?ver=1.0",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/js/lib/handlebars.js?ver=5.1.2",
+        "https://meet.jit.si/external_api.js?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/js/lib/jquery.mobile.min.js?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/js/lib/moment.min.js?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/js/lib/moment_timezone_min.js?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/js/lib/jquery.mousewheel.min.js?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/js/eventon_script.js?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventon-daily-view/assets/jquery.mousewheel.min.js?ver=2.1.12",
+        "https://tonytubo.tv/wp-content/plugins/eventon-daily-view/assets/dv_script.js?ver=2.1.12"
+      ],
+      "stylesheets": [
+        "https://tonytubo.tv/wp-includes/css/dist/block-library/style.min.css?ver=7.1.5",
+        "https://tonytubo.tv/wp-includes/css/dashicons.min.css?ver=7.1.5",
+        "https://tonytubo.tv/wp-content/plugins/theme-my-login/assets/styles/theme-my-login.min.css?ver=7.3.1",
+        "https://tonytubo.tv/wp-content/plugins/wp-pagenavi/css/wp-pagenavi.css?ver=3.0.1",
+        "https://tonytubo.tv/wp-content/themes/vidmov/style.css?ver=7.1.5",
+        "https://fonts.googleapis.com/css2?family=Play:wght@400;700&&ver=1.0.0#038;display=swap",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/font-awesome/css/all.min.css?ver=5.15.4",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/overlay-scrollbars/OverlayScrollbars.min.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov-child/style.css?ver=7.1.5",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/header/h-alyssa.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/header/sticky-menu/sticky-menu.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/video/assets/player.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/audio/assets/player.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/cast/assets/cast-variant.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/inc/mycred-sell-content/assets/mycred-sell-content.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/header/mega-menu/mega-menu.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/btwes.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/dark-version.css?ver=1.0.0",
+        "https://fonts.googleapis.com/css?family=Noto+Sans:400,400italic,700|Poppins:700,800,900&subset=latin%2Clatin-ext&ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/css/eventon_styles.css?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/fonts/all.css?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/css/eventon_dynamic_styles.css?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventon-daily-view/assets/dv_styles.css?ver=7.1.5",
+        "https://tonytubo.tv/wp-content/themes/vidmov/footer.css?ver=1.0.0"
+      ],
+      "media": []
+    },
+    {
+      "requested_url": "https://tonytubo.tv/streaming/bonus-hunt-alle-big-bass-a-max-bet-e-spinnate-pazze",
+      "url": "https://tonytubo.tv/streaming/bonus-hunt-alle-big-bass-a-max-bet-e-spinnate-pazze/",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=UTF-8",
+        "cf-ray": "a62cfbad9c066969-DFW",
+        "server": "cloudflare"
+      },
+      "bytes_read": 79623,
+      "truncated": false,
+      "error": null,
+      "title": "Bonus Hunt alle Big Bass a Max Bet e spinnate pazze – Tony Tubo TV | WEB TV Streaming",
+      "meta": [
+        {
+          "name": null,
+          "property": null,
+          "content": null
+        },
+        {
+          "name": "viewport",
+          "property": null,
+          "content": "width=device-width, initial-scale=1, maximum-scale=1"
+        },
+        {
+          "name": "robots",
+          "property": null,
+          "content": "max-image-preview:large"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "WordPress 7.1.5"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "Redux 4.5.19"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "Site Kit by Google 1.192.0"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "Elementor 4.4.2; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap"
+        },
+        {
+          "name": "msapplication-TileImage",
+          "property": null,
+          "content": "https://tonytubo.tv/wp-content/uploads/2026/05/cropped-avatar-tv-270x270.png"
+        }
+      ],
+      "text_excerpt": "Bonus Hunt alle Big Bass a Max Bet e spinnate pazze – Tony Tubo TV | WEB TV Streaming img:is([sizes=auto i],[sizes^=\"auto,\" i]){contain-intrinsic-size:3000px 1500px}\n/*# sourceURL=wp-img-auto-sizes-contain-inline-css */ img.wp-smiley, img.emoji {\n\t\tdisplay: inline !important;\n\t\tborder: none !important;\n\t\tbox-shadow: none !important;\n\t\theight: 1em !important;\n\t\twidth: 1em !important;\n\t\tmargin: 0 0.07em !important;\n\t\tvertical-align: -0.1em !important;\n\t\tbackground: none !important;\n\t\tpadding: 0 !important;\n\t}\n/*# sourceURL=wp-emoji-styles-inline-css */ /*! This file is auto-generated */\n.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}\n/*# sourceURL=/wp-includes/css/classic-themes.min.css */ ( function( w, d, s, l, i ) {\n\t\t\t\tw[l] = w[l] || [];\n\t\t\t\tw[l].push( {'gtm.start': new Date().getTime(), event: 'gtm.js'} );\n\t\t\t\tvar f = d.getElementsByTagName( s )[0],\n\t\t\t\t\tj = d.createElement( s ), dl = l != 'dataLayer' ? '&l=' + l : '';\n\t\t\t\tj.async = true;\n\t\t\t\tj.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;\n\t\t\t\tf.parentNode.insertBefore( j, f );\n\t\t\t} )( window, document, 'script', 'dataLayer', 'GTM-MN2L8NN6' ); .beeteam368-searchbox {\n    display: none;\n}\n\n.beeteam368-bt-",
+      "iframes": [
+        "https://www.googletagmanager.com/ns.html?id=GTM-MN2L8NN6"
+      ],
+      "scripts": [
+        "https://embeds.iubenda.com/widgets/c901c013-6694-4191-acbf-4060ec265f11.js",
+        "https://tonytubo.tv/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://tonytubo.tv/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/btwes.js?ver=1.0.0",
+        "https://www.googletagmanager.com/gtag/js?id=GT-MR2R8S7C",
+        "https://tonytubo.tv/wp-content/plugins/iubenda-cookie-law-solution/assets/js/frontend.js?ver=3.13.8",
+        "https://tonytubo.tv/wp-content/plugins/theme-my-login/assets/scripts/theme-my-login.min.js?ver=7.3.1",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/overlay-scrollbars/OverlayScrollbars.min.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/js.cookie.min.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/main.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/video/assets/player.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/inc/pro-player/assets/pro-player.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/inc/mega-menu/assets/mega-menu.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/wp-statistics/assets/js/tracker.js?ver=14.17.1",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.4.2",
+        "https://tonytubo.tv/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-content-events-90bacb156ab34fa090db.js",
+        "https://cdn.iubenda.com/cons/iubenda_cons.js?ver=3.13.8",
+        "https://tonytubo.tv/wp-content/plugins/iubenda-cookie-law-solution/assets/js/cons.js?ver=3.13.8"
+      ],
+      "stylesheets": [
+        "https://tonytubo.tv/wp-includes/css/dashicons.min.css?ver=7.1.5",
+        "https://tonytubo.tv/wp-content/plugins/theme-my-login/assets/styles/theme-my-login.min.css?ver=7.3.1",
+        "https://tonytubo.tv/wp-content/plugins/wp-pagenavi/css/wp-pagenavi.css?ver=3.0.1",
+        "https://tonytubo.tv/wp-content/themes/vidmov/style.css?ver=7.1.5",
+        "https://fonts.googleapis.com/css2?family=Play:wght@400;700&&ver=1.0.0#038;display=swap",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/font-awesome/css/all.min.css?ver=5.15.4",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/overlay-scrollbars/OverlayScrollbars.min.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov-child/style.css?ver=7.1.5",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/header/h-alyssa.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/header/sticky-menu/sticky-menu.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/video/assets/player.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/audio/assets/player.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/cast/assets/cast-variant.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/inc/mycred-sell-content/assets/mycred-sell-content.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/header/mega-menu/mega-menu.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/btwes.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/dark-version.css?ver=1.0.0",
+        "https://fonts.googleapis.com/css?family=Noto+Sans:400,400italic,700|Poppins:700,800,900&subset=latin%2Clatin-ext&ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/css/eventon_styles.css?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/fonts/all.css?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/css/eventon_dynamic_styles.css?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventon-daily-view/assets/dv_styles.css?ver=7.1.5",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/uploads/elementor/css/post-7.css?ver=1796051265",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/elementor/assets/block/block.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/elementor/assets/slider/slider.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/elementor/assets/player/player.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/assets/front-end/pagination/pagination.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/elementor/assets/block-pro/block-pro.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/elementor/assets/slider-pro/slider-pro.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/swiper-slider/swiper-bundle.min.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/css/widget-spacer.min.css?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/uploads/elementor/css/post-11301.css?ver=1796055484",
+        "https://tonytubo.tv/wp-content/uploads/elementor/css/base-desktop.css?ver=6b0d9141989d7",
+        "https://tonytubo.tv/wp-content/uploads/elementor/css/base-mobile.css?ver=6b0d9141989d7",
+        "https://fonts.googleapis.com/css?family=Roboto:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+        "https://fonts.googleapis.com/css?family=Roboto+Slab:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+        "https://tonytubo.tv/wp-content/themes/vidmov/footer.css?ver=1.0.0"
+      ],
+      "media": []
+    },
+    {
+      "requested_url": "https://tonytubo.tv/streaming/sessione-da-big-win-alla-book-of-ra-magic",
+      "url": "https://tonytubo.tv/streaming/sessione-da-big-win-alla-book-of-ra-magic/",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=UTF-8",
+        "cf-ray": "a62cfbb778f16969-DFW",
+        "server": "cloudflare"
+      },
+      "bytes_read": 79070,
+      "truncated": false,
+      "error": null,
+      "title": "Sessione da Big Win alla Book of Ra Magic – Tony Tubo TV | WEB TV Streaming",
+      "meta": [
+        {
+          "name": null,
+          "property": null,
+          "content": null
+        },
+        {
+          "name": "viewport",
+          "property": null,
+          "content": "width=device-width, initial-scale=1, maximum-scale=1"
+        },
+        {
+          "name": "robots",
+          "property": null,
+          "content": "max-image-preview:large"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "WordPress 7.1.5"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "Redux 4.5.19"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "Site Kit by Google 1.192.0"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "Elementor 4.4.2; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap"
+        },
+        {
+          "name": "msapplication-TileImage",
+          "property": null,
+          "content": "https://tonytubo.tv/wp-content/uploads/2026/05/cropped-avatar-tv-270x270.png"
+        }
+      ],
+      "text_excerpt": "Sessione da Big Win alla Book of Ra Magic – Tony Tubo TV | WEB TV Streaming img:is([sizes=auto i],[sizes^=\"auto,\" i]){contain-intrinsic-size:3000px 1500px}\n/*# sourceURL=wp-img-auto-sizes-contain-inline-css */ img.wp-smiley, img.emoji {\n\t\tdisplay: inline !important;\n\t\tborder: none !important;\n\t\tbox-shadow: none !important;\n\t\theight: 1em !important;\n\t\twidth: 1em !important;\n\t\tmargin: 0 0.07em !important;\n\t\tvertical-align: -0.1em !important;\n\t\tbackground: none !important;\n\t\tpadding: 0 !important;\n\t}\n/*# sourceURL=wp-emoji-styles-inline-css */ /*! This file is auto-generated */\n.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}\n/*# sourceURL=/wp-includes/css/classic-themes.min.css */ ( function( w, d, s, l, i ) {\n\t\t\t\tw[l] = w[l] || [];\n\t\t\t\tw[l].push( {'gtm.start': new Date().getTime(), event: 'gtm.js'} );\n\t\t\t\tvar f = d.getElementsByTagName( s )[0],\n\t\t\t\t\tj = d.createElement( s ), dl = l != 'dataLayer' ? '&l=' + l : '';\n\t\t\t\tj.async = true;\n\t\t\t\tj.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;\n\t\t\t\tf.parentNode.insertBefore( j, f );\n\t\t\t} )( window, document, 'script', 'dataLayer', 'GTM-MN2L8NN6' ); .beeteam368-searchbox {\n    display: none;\n}\n\n.beeteam368-bt-ft-img {\n ",
+      "iframes": [
+        "https://www.googletagmanager.com/ns.html?id=GTM-MN2L8NN6"
+      ],
+      "scripts": [
+        "https://embeds.iubenda.com/widgets/c901c013-6694-4191-acbf-4060ec265f11.js",
+        "https://tonytubo.tv/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://tonytubo.tv/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/btwes.js?ver=1.0.0",
+        "https://www.googletagmanager.com/gtag/js?id=GT-MR2R8S7C",
+        "https://tonytubo.tv/wp-content/plugins/iubenda-cookie-law-solution/assets/js/frontend.js?ver=3.13.8",
+        "https://tonytubo.tv/wp-content/plugins/theme-my-login/assets/scripts/theme-my-login.min.js?ver=7.3.1",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/overlay-scrollbars/OverlayScrollbars.min.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/js.cookie.min.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/main.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/video/assets/player.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/inc/pro-player/assets/pro-player.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/inc/mega-menu/assets/mega-menu.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/wp-statistics/assets/js/tracker.js?ver=14.17.1",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.4.2",
+        "https://tonytubo.tv/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-content-events-90bacb156ab34fa090db.js",
+        "https://cdn.iubenda.com/cons/iubenda_cons.js?ver=3.13.8",
+        "https://tonytubo.tv/wp-content/plugins/iubenda-cookie-law-solution/assets/js/cons.js?ver=3.13.8"
+      ],
+      "stylesheets": [
+        "https://tonytubo.tv/wp-includes/css/dashicons.min.css?ver=7.1.5",
+        "https://tonytubo.tv/wp-content/plugins/theme-my-login/assets/styles/theme-my-login.min.css?ver=7.3.1",
+        "https://tonytubo.tv/wp-content/plugins/wp-pagenavi/css/wp-pagenavi.css?ver=3.0.1",
+        "https://tonytubo.tv/wp-content/themes/vidmov/style.css?ver=7.1.5",
+        "https://fonts.googleapis.com/css2?family=Play:wght@400;700&&ver=1.0.0#038;display=swap",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/font-awesome/css/all.min.css?ver=5.15.4",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/overlay-scrollbars/OverlayScrollbars.min.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov-child/style.css?ver=7.1.5",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/header/h-alyssa.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/header/sticky-menu/sticky-menu.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/video/assets/player.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/audio/assets/player.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/cast/assets/cast-variant.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/inc/mycred-sell-content/assets/mycred-sell-content.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/header/mega-menu/mega-menu.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/btwes.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/dark-version.css?ver=1.0.0",
+        "https://fonts.googleapis.com/css?family=Noto+Sans:400,400italic,700|Poppins:700,800,900&subset=latin%2Clatin-ext&ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/css/eventon_styles.css?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/fonts/all.css?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/css/eventon_dynamic_styles.css?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventon-daily-view/assets/dv_styles.css?ver=7.1.5",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/uploads/elementor/css/post-7.css?ver=1796051265",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/elementor/assets/block/block.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/elementor/assets/slider/slider.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/elementor/assets/player/player.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/assets/front-end/pagination/pagination.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/elementor/assets/block-pro/block-pro.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/elementor/assets/slider-pro/slider-pro.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/swiper-slider/swiper-bundle.min.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/css/widget-spacer.min.css?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/uploads/elementor/css/post-9018.css?ver=1796074541",
+        "https://tonytubo.tv/wp-content/uploads/elementor/css/base-desktop.css?ver=6b0d9141989d7",
+        "https://tonytubo.tv/wp-content/uploads/elementor/css/base-mobile.css?ver=6b0d9141989d7",
+        "https://fonts.googleapis.com/css?family=Roboto:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+        "https://fonts.googleapis.com/css?family=Roboto+Slab:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+        "https://tonytubo.tv/wp-content/themes/vidmov/footer.css?ver=1.0.0"
+      ],
+      "media": []
+    },
+    {
+      "requested_url": "https://tonytubo.tv/streaming/big-win-devastante-alla-wildies",
+      "url": "https://tonytubo.tv/streaming/big-win-devastante-alla-wildies/",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=UTF-8",
+        "cf-ray": "a62cfbc1ba426969-DFW",
+        "server": "cloudflare"
+      },
+      "bytes_read": 78953,
+      "truncated": false,
+      "error": null,
+      "title": "Big Win devastante alla Wildies – Tony Tubo TV | WEB TV Streaming",
+      "meta": [
+        {
+          "name": null,
+          "property": null,
+          "content": null
+        },
+        {
+          "name": "viewport",
+          "property": null,
+          "content": "width=device-width, initial-scale=1, maximum-scale=1"
+        },
+        {
+          "name": "robots",
+          "property": null,
+          "content": "max-image-preview:large"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "WordPress 7.1.5"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "Redux 4.5.19"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "Site Kit by Google 1.192.0"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "Elementor 4.4.2; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap"
+        },
+        {
+          "name": "msapplication-TileImage",
+          "property": null,
+          "content": "https://tonytubo.tv/wp-content/uploads/2026/05/cropped-avatar-tv-270x270.png"
+        }
+      ],
+      "text_excerpt": "Big Win devastante alla Wildies – Tony Tubo TV | WEB TV Streaming img:is([sizes=auto i],[sizes^=\"auto,\" i]){contain-intrinsic-size:3000px 1500px}\n/*# sourceURL=wp-img-auto-sizes-contain-inline-css */ img.wp-smiley, img.emoji {\n\t\tdisplay: inline !important;\n\t\tborder: none !important;\n\t\tbox-shadow: none !important;\n\t\theight: 1em !important;\n\t\twidth: 1em !important;\n\t\tmargin: 0 0.07em !important;\n\t\tvertical-align: -0.1em !important;\n\t\tbackground: none !important;\n\t\tpadding: 0 !important;\n\t}\n/*# sourceURL=wp-emoji-styles-inline-css */ /*! This file is auto-generated */\n.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}\n/*# sourceURL=/wp-includes/css/classic-themes.min.css */ ( function( w, d, s, l, i ) {\n\t\t\t\tw[l] = w[l] || [];\n\t\t\t\tw[l].push( {'gtm.start': new Date().getTime(), event: 'gtm.js'} );\n\t\t\t\tvar f = d.getElementsByTagName( s )[0],\n\t\t\t\t\tj = d.createElement( s ), dl = l != 'dataLayer' ? '&l=' + l : '';\n\t\t\t\tj.async = true;\n\t\t\t\tj.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;\n\t\t\t\tf.parentNode.insertBefore( j, f );\n\t\t\t} )( window, document, 'script', 'dataLayer', 'GTM-MN2L8NN6' ); .beeteam368-searchbox {\n    display: none;\n}\n\n.beeteam368-bt-ft-img {\n    display",
+      "iframes": [
+        "https://www.googletagmanager.com/ns.html?id=GTM-MN2L8NN6"
+      ],
+      "scripts": [
+        "https://embeds.iubenda.com/widgets/c901c013-6694-4191-acbf-4060ec265f11.js",
+        "https://tonytubo.tv/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://tonytubo.tv/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/btwes.js?ver=1.0.0",
+        "https://www.googletagmanager.com/gtag/js?id=GT-MR2R8S7C",
+        "https://tonytubo.tv/wp-content/plugins/iubenda-cookie-law-solution/assets/js/frontend.js?ver=3.13.8",
+        "https://tonytubo.tv/wp-content/plugins/theme-my-login/assets/scripts/theme-my-login.min.js?ver=7.3.1",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/overlay-scrollbars/OverlayScrollbars.min.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/js.cookie.min.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/main.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/video/assets/player.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/inc/pro-player/assets/pro-player.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/inc/mega-menu/assets/mega-menu.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/wp-statistics/assets/js/tracker.js?ver=14.17.1",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.4.2",
+        "https://tonytubo.tv/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-content-events-90bacb156ab34fa090db.js",
+        "https://cdn.iubenda.com/cons/iubenda_cons.js?ver=3.13.8",
+        "https://tonytubo.tv/wp-content/plugins/iubenda-cookie-law-solution/assets/js/cons.js?ver=3.13.8"
+      ],
+      "stylesheets": [
+        "https://tonytubo.tv/wp-includes/css/dashicons.min.css?ver=7.1.5",
+        "https://tonytubo.tv/wp-content/plugins/theme-my-login/assets/styles/theme-my-login.min.css?ver=7.3.1",
+        "https://tonytubo.tv/wp-content/plugins/wp-pagenavi/css/wp-pagenavi.css?ver=3.0.1",
+        "https://tonytubo.tv/wp-content/themes/vidmov/style.css?ver=7.1.5",
+        "https://fonts.googleapis.com/css2?family=Play:wght@400;700&&ver=1.0.0#038;display=swap",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/font-awesome/css/all.min.css?ver=5.15.4",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/overlay-scrollbars/OverlayScrollbars.min.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov-child/style.css?ver=7.1.5",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/header/h-alyssa.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/header/sticky-menu/sticky-menu.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/video/assets/player.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/audio/assets/player.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/cast/assets/cast-variant.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/inc/mycred-sell-content/assets/mycred-sell-content.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/header/mega-menu/mega-menu.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/btwes.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/dark-version.css?ver=1.0.0",
+        "https://fonts.googleapis.com/css?family=Noto+Sans:400,400italic,700|Poppins:700,800,900&subset=latin%2Clatin-ext&ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/css/eventon_styles.css?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/fonts/all.css?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/css/eventon_dynamic_styles.css?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventon-daily-view/assets/dv_styles.css?ver=7.1.5",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/uploads/elementor/css/post-7.css?ver=1796051265",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/elementor/assets/block/block.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/elementor/assets/slider/slider.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/elementor/assets/player/player.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/assets/front-end/pagination/pagination.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/elementor/assets/block-pro/block-pro.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/elementor/assets/slider-pro/slider-pro.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/swiper-slider/swiper-bundle.min.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/css/widget-spacer.min.css?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/uploads/elementor/css/post-10433.css?ver=1796057855",
+        "https://tonytubo.tv/wp-content/uploads/elementor/css/base-desktop.css?ver=6b0d9141989d7",
+        "https://tonytubo.tv/wp-content/uploads/elementor/css/base-mobile.css?ver=6b0d9141989d7",
+        "https://fonts.googleapis.com/css?family=Roboto:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+        "https://fonts.googleapis.com/css?family=Roboto+Slab:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+        "https://tonytubo.tv/wp-content/themes/vidmov/footer.css?ver=1.0.0"
+      ],
+      "media": []
+    },
+    {
+      "requested_url": "https://tonytubo.tv/streaming/max-win-da-record-alla-kill-em-all",
+      "url": "https://tonytubo.tv/streaming/max-win-da-record-alla-kill-em-all/",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=UTF-8",
+        "cf-ray": "a62cfbcbe9d86969-DFW",
+        "server": "cloudflare"
+      },
+      "bytes_read": 78674,
+      "truncated": false,
+      "error": null,
+      "title": "Max Win da record alla KILL EM ALL – Tony Tubo TV | WEB TV Streaming",
+      "meta": [
+        {
+          "name": null,
+          "property": null,
+          "content": null
+        },
+        {
+          "name": "viewport",
+          "property": null,
+          "content": "width=device-width, initial-scale=1, maximum-scale=1"
+        },
+        {
+          "name": "robots",
+          "property": null,
+          "content": "max-image-preview:large"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "WordPress 7.1.5"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "Redux 4.5.19"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "Site Kit by Google 1.192.0"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "Elementor 4.4.2; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap"
+        },
+        {
+          "name": "msapplication-TileImage",
+          "property": null,
+          "content": "https://tonytubo.tv/wp-content/uploads/2026/05/cropped-avatar-tv-270x270.png"
+        }
+      ],
+      "text_excerpt": "Max Win da record alla KILL EM ALL – Tony Tubo TV | WEB TV Streaming img:is([sizes=auto i],[sizes^=\"auto,\" i]){contain-intrinsic-size:3000px 1500px}\n/*# sourceURL=wp-img-auto-sizes-contain-inline-css */ img.wp-smiley, img.emoji {\n\t\tdisplay: inline !important;\n\t\tborder: none !important;\n\t\tbox-shadow: none !important;\n\t\theight: 1em !important;\n\t\twidth: 1em !important;\n\t\tmargin: 0 0.07em !important;\n\t\tvertical-align: -0.1em !important;\n\t\tbackground: none !important;\n\t\tpadding: 0 !important;\n\t}\n/*# sourceURL=wp-emoji-styles-inline-css */ /*! This file is auto-generated */\n.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}\n/*# sourceURL=/wp-includes/css/classic-themes.min.css */ ( function( w, d, s, l, i ) {\n\t\t\t\tw[l] = w[l] || [];\n\t\t\t\tw[l].push( {'gtm.start': new Date().getTime(), event: 'gtm.js'} );\n\t\t\t\tvar f = d.getElementsByTagName( s )[0],\n\t\t\t\t\tj = d.createElement( s ), dl = l != 'dataLayer' ? '&l=' + l : '';\n\t\t\t\tj.async = true;\n\t\t\t\tj.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;\n\t\t\t\tf.parentNode.insertBefore( j, f );\n\t\t\t} )( window, document, 'script', 'dataLayer', 'GTM-MN2L8NN6' ); .beeteam368-searchbox {\n    display: none;\n}\n\n.beeteam368-bt-ft-img {\n    disp",
+      "iframes": [
+        "https://www.googletagmanager.com/ns.html?id=GTM-MN2L8NN6"
+      ],
+      "scripts": [
+        "https://embeds.iubenda.com/widgets/c901c013-6694-4191-acbf-4060ec265f11.js",
+        "https://tonytubo.tv/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://tonytubo.tv/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/btwes.js?ver=1.0.0",
+        "https://www.googletagmanager.com/gtag/js?id=GT-MR2R8S7C",
+        "https://tonytubo.tv/wp-content/plugins/iubenda-cookie-law-solution/assets/js/frontend.js?ver=3.13.8",
+        "https://tonytubo.tv/wp-content/plugins/theme-my-login/assets/scripts/theme-my-login.min.js?ver=7.3.1",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/overlay-scrollbars/OverlayScrollbars.min.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/js.cookie.min.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/main.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/video/assets/player.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/inc/pro-player/assets/pro-player.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/inc/mega-menu/assets/mega-menu.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/wp-statistics/assets/js/tracker.js?ver=14.17.1",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.4.2",
+        "https://tonytubo.tv/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-content-events-90bacb156ab34fa090db.js",
+        "https://cdn.iubenda.com/cons/iubenda_cons.js?ver=3.13.8",
+        "https://tonytubo.tv/wp-content/plugins/iubenda-cookie-law-solution/assets/js/cons.js?ver=3.13.8"
+      ],
+      "stylesheets": [
+        "https://tonytubo.tv/wp-includes/css/dashicons.min.css?ver=7.1.5",
+        "https://tonytubo.tv/wp-content/plugins/theme-my-login/assets/styles/theme-my-login.min.css?ver=7.3.1",
+        "https://tonytubo.tv/wp-content/plugins/wp-pagenavi/css/wp-pagenavi.css?ver=3.0.1",
+        "https://tonytubo.tv/wp-content/themes/vidmov/style.css?ver=7.1.5",
+        "https://fonts.googleapis.com/css2?family=Play:wght@400;700&&ver=1.0.0#038;display=swap",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/font-awesome/css/all.min.css?ver=5.15.4",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/overlay-scrollbars/OverlayScrollbars.min.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov-child/style.css?ver=7.1.5",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/header/h-alyssa.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/header/sticky-menu/sticky-menu.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/video/assets/player.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/audio/assets/player.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/cast/assets/cast-variant.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/inc/mycred-sell-content/assets/mycred-sell-content.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/header/mega-menu/mega-menu.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/btwes.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/dark-version.css?ver=1.0.0",
+        "https://fonts.googleapis.com/css?family=Noto+Sans:400,400italic,700|Poppins:700,800,900&subset=latin%2Clatin-ext&ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/css/eventon_styles.css?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/fonts/all.css?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/css/eventon_dynamic_styles.css?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventon-daily-view/assets/dv_styles.css?ver=7.1.5",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/uploads/elementor/css/post-7.css?ver=1796051265",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/elementor/assets/block/block.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/elementor/assets/slider/slider.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/elementor/assets/player/player.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/assets/front-end/pagination/pagination.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/elementor/assets/block-pro/block-pro.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/elementor/assets/slider-pro/slider-pro.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/swiper-slider/swiper-bundle.min.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/css/widget-spacer.min.css?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/uploads/elementor/css/post-7143.css?ver=1796074544",
+        "https://tonytubo.tv/wp-content/uploads/elementor/css/base-desktop.css?ver=6b0d9141989d7",
+        "https://tonytubo.tv/wp-content/uploads/elementor/css/local-7143-frontend-desktop.css?ver=6b0dec307ea34",
+        "https://tonytubo.tv/wp-content/uploads/elementor/css/base-mobile.css?ver=6b0d9141989d7",
+        "https://fonts.googleapis.com/css?family=Roboto:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+        "https://fonts.googleapis.com/css?family=Roboto+Slab:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+        "https://tonytubo.tv/wp-content/themes/vidmov/footer.css?ver=1.0.0"
+      ],
+      "media": []
+    },
+    {
+      "requested_url": "https://tonytubo.tv/streaming/big-bass-splash-spaccata-con-pescatore-x10",
+      "url": "https://tonytubo.tv/streaming/big-bass-splash-spaccata-con-pescatore-x10/",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=UTF-8",
+        "cf-ray": "a62cfbd62b5c6969-DFW",
+        "server": "cloudflare"
+      },
+      "bytes_read": 79284,
+      "truncated": false,
+      "error": null,
+      "title": "Big Bass Splash spaccata con pescatore x10 – Tony Tubo TV | WEB TV Streaming",
+      "meta": [
+        {
+          "name": null,
+          "property": null,
+          "content": null
+        },
+        {
+          "name": "viewport",
+          "property": null,
+          "content": "width=device-width, initial-scale=1, maximum-scale=1"
+        },
+        {
+          "name": "robots",
+          "property": null,
+          "content": "max-image-preview:large"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "WordPress 7.1.5"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "Redux 4.5.19"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "Site Kit by Google 1.192.0"
+        },
+        {
+          "name": "generator",
+          "property": null,
+          "content": "Elementor 4.4.2; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap"
+        },
+        {
+          "name": "msapplication-TileImage",
+          "property": null,
+          "content": "https://tonytubo.tv/wp-content/uploads/2026/05/cropped-avatar-tv-270x270.png"
+        }
+      ],
+      "text_excerpt": "Big Bass Splash spaccata con pescatore x10 – Tony Tubo TV | WEB TV Streaming img:is([sizes=auto i],[sizes^=\"auto,\" i]){contain-intrinsic-size:3000px 1500px}\n/*# sourceURL=wp-img-auto-sizes-contain-inline-css */ img.wp-smiley, img.emoji {\n\t\tdisplay: inline !important;\n\t\tborder: none !important;\n\t\tbox-shadow: none !important;\n\t\theight: 1em !important;\n\t\twidth: 1em !important;\n\t\tmargin: 0 0.07em !important;\n\t\tvertical-align: -0.1em !important;\n\t\tbackground: none !important;\n\t\tpadding: 0 !important;\n\t}\n/*# sourceURL=wp-emoji-styles-inline-css */ /*! This file is auto-generated */\n.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}\n/*# sourceURL=/wp-includes/css/classic-themes.min.css */ ( function( w, d, s, l, i ) {\n\t\t\t\tw[l] = w[l] || [];\n\t\t\t\tw[l].push( {'gtm.start': new Date().getTime(), event: 'gtm.js'} );\n\t\t\t\tvar f = d.getElementsByTagName( s )[0],\n\t\t\t\t\tj = d.createElement( s ), dl = l != 'dataLayer' ? '&l=' + l : '';\n\t\t\t\tj.async = true;\n\t\t\t\tj.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;\n\t\t\t\tf.parentNode.insertBefore( j, f );\n\t\t\t} )( window, document, 'script', 'dataLayer', 'GTM-MN2L8NN6' ); .beeteam368-searchbox {\n    display: none;\n}\n\n.beeteam368-bt-ft-img {\n",
+      "iframes": [
+        "https://www.googletagmanager.com/ns.html?id=GTM-MN2L8NN6"
+      ],
+      "scripts": [
+        "https://embeds.iubenda.com/widgets/c901c013-6694-4191-acbf-4060ec265f11.js",
+        "https://tonytubo.tv/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://tonytubo.tv/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/btwes.js?ver=1.0.0",
+        "https://www.googletagmanager.com/gtag/js?id=GT-MR2R8S7C",
+        "https://play.webvideocore.net/js/dplayer.js",
+        "https://tonytubo.tv/wp-content/plugins/iubenda-cookie-law-solution/assets/js/frontend.js?ver=3.13.8",
+        "https://tonytubo.tv/wp-content/plugins/theme-my-login/assets/scripts/theme-my-login.min.js?ver=7.3.1",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/overlay-scrollbars/OverlayScrollbars.min.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/js.cookie.min.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/main.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/video/assets/player.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/inc/pro-player/assets/pro-player.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/inc/mega-menu/assets/mega-menu.js?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/wp-statistics/assets/js/tracker.js?ver=14.17.1",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.4.2",
+        "https://tonytubo.tv/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-content-events-90bacb156ab34fa090db.js",
+        "https://cdn.iubenda.com/cons/iubenda_cons.js?ver=3.13.8",
+        "https://tonytubo.tv/wp-content/plugins/iubenda-cookie-law-solution/assets/js/cons.js?ver=3.13.8"
+      ],
+      "stylesheets": [
+        "https://tonytubo.tv/wp-includes/css/dashicons.min.css?ver=7.1.5",
+        "https://tonytubo.tv/wp-content/plugins/theme-my-login/assets/styles/theme-my-login.min.css?ver=7.3.1",
+        "https://tonytubo.tv/wp-content/plugins/wp-pagenavi/css/wp-pagenavi.css?ver=3.0.1",
+        "https://tonytubo.tv/wp-content/themes/vidmov/style.css?ver=7.1.5",
+        "https://fonts.googleapis.com/css2?family=Play:wght@400;700&&ver=1.0.0#038;display=swap",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/font-awesome/css/all.min.css?ver=5.15.4",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/overlay-scrollbars/OverlayScrollbars.min.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov-child/style.css?ver=7.1.5",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/header/h-alyssa.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/header/sticky-menu/sticky-menu.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/video/assets/player.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/audio/assets/player.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/inc/cast/assets/cast-variant.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/inc/mycred-sell-content/assets/mycred-sell-content.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/header/mega-menu/mega-menu.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/css/btwes.css?ver=1.0.0",
+        "https://tonytubo.tv/wp-content/themes/vidmov/dark-version.css?ver=1.0.0",
+        "https://fonts.googleapis.com/css?family=Noto+Sans:400,400italic,700|Poppins:700,800,900&subset=latin%2Clatin-ext&ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/css/eventon_styles.css?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/fonts/all.css?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventON/assets/css/eventon_dynamic_styles.css?ver=5.1.2",
+        "https://tonytubo.tv/wp-content/plugins/eventon-daily-view/assets/dv_styles.css?ver=7.1.5",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/uploads/elementor/css/post-7.css?ver=1796051265",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/elementor/assets/block/block.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/elementor/assets/slider/slider.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions/elementor/assets/player/player.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/assets/front-end/pagination/pagination.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/elementor/assets/block-pro/block-pro.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/beeteam368-extensions-pro/elementor/assets/slider-pro/slider-pro.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/themes/vidmov/js/swiper-slider/swiper-bundle.min.css?ver=2.3.9",
+        "https://tonytubo.tv/wp-content/plugins/elementor/assets/css/widget-spacer.min.css?ver=4.4.2",
+        "https://tonytubo.tv/wp-content/uploads/elementor/css/post-6191.css?ver=1796074546",
+        "https://tonytubo.tv/wp-content/uploads/elementor/css/base-desktop.css?ver=6b0d9141989d7",
+        "https://tonytubo.tv/wp-content/uploads/elementor/css/local-6191-frontend-desktop.css?ver=6b0dec3236a46",
+        "https://tonytubo.tv/wp-content/uploads/elementor/css/base-mobile.css?ver=6b0d9141989d7",
+        "https://fonts.googleapis.com/css?family=Roboto:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+        "https://fonts.googleapis.com/css?family=Roboto+Slab:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+        "https://tonytubo.tv/wp-content/themes/vidmov/footer.css?ver=1.0.0"
+      ],
+      "media": []
+    }
+  ],
+  "discovered_internal_urls": [
+    "https://tonytubo.tv/",
+    "https://tonytubo.tv/?s/",
+    "https://tonytubo.tv/schedule-program",
+    "https://tonytubo.tv/streaming/acquisto-a-max-bet-e-spinnate-pazze-alla-big-bass-mission-fishin",
+    "https://tonytubo.tv/streaming/acquisto-folle-alla-big-bass-vegas-con-ciro-e-renato",
+    "https://tonytubo.tv/streaming/big-bass-splash-spaccata-con-pescatore-x10",
+    "https://tonytubo.tv/streaming/big-win-al-dragonara",
+    "https://tonytubo.tv/streaming/big-win-alla-pink-elephants-2-con-acquisto-a-bet-max",
+    "https://tonytubo.tv/streaming/big-win-alla-wild-booster-con-i-giri-a-x100",
+    "https://tonytubo.tv/streaming/big-win-da-record-alla-cult",
+    "https://tonytubo.tv/streaming/big-win-devastante-alla-wild-west-gold-blazing-bounty-con-ciro-e-renato",
+    "https://tonytubo.tv/streaming/big-win-devastante-alla-wildies",
+    "https://tonytubo.tv/streaming/big-win-fantastica-alla-mochimon",
+    "https://tonytubo.tv/streaming/big-win-pazzesca-alla-dinopolis",
+    "https://tonytubo.tv/streaming/big-win-pazzesca-alla-mental-2",
+    "https://tonytubo.tv/streaming/bonus-devastante-alla-sugar-rush-1000-a-max-bet",
+    "https://tonytubo.tv/streaming/bonus-hunt-alle-big-bass-a-max-bet-e-spinnate-pazze",
+    "https://tonytubo.tv/streaming/bonus-spinnato-a-bet-max-alla-big-bass-bonanza-reel-action",
+    "https://tonytubo.tv/streaming/ci-riproviamo-al-dragonara-a-spaccare-le-book",
+    "https://tonytubo.tv/streaming/ci-riproviamo-al-dragonara-alle-book-of-ra-e-lord-of-the-ocean",
+    "https://tonytubo.tv/streaming/ciro-guardiola-distrugge-la-bourbon-spin",
+    "https://tonytubo.tv/streaming/ciro-guardiola-distrugge-la-ice-joker",
+    "https://tonytubo.tv/streaming/ciro-guardiola-prova-in-esclusiva-la-gates-of-olympus-2500",
+    "https://tonytubo.tv/streaming/ciro-prova-in-esclusiva-la-nuova-pirots-5",
+    "https://tonytubo.tv/streaming/ciro-prova-la-pissed-per-la-prima-volta-e-fa-max-win",
+    "https://tonytubo.tv/streaming/cult-spaccata-con-acquisto-a-bet-max",
+    "https://tonytubo.tv/streaming/distrutta-la-nuova-dog-house",
+    "https://tonytubo.tv/streaming/ho-preso-il-cash-hunt-x20-al-crazy-time",
+    "https://tonytubo.tv/streaming/ice-fishing-e-crazy-time-big-win-pazzesche",
+    "https://tonytubo.tv/streaming/john-hunter-and-the-book-of-tut-megaways-spaccata",
+    "https://tonytubo.tv/streaming/la-cult-colpisce-ancora",
+    "https://tonytubo.tv/streaming/legacy-of-dead-si-mette-a-attivazioni",
+    "https://tonytubo.tv/streaming/live-15-maggio-2026-casino",
+    "https://tonytubo.tv/streaming/live-16-novembre-2026",
+    "https://tonytubo.tv/streaming/live-17-novembre-2026",
+    "https://tonytubo.tv/streaming/live-19-novembre-2026",
+    "https://tonytubo.tv/streaming/live-23-novembre-2026",
+    "https://tonytubo.tv/streaming/max-win-alla-greedy-miner-di-ciro-primo-al-mondo",
+    "https://tonytubo.tv/streaming/max-win-alla-starlight-princess",
+    "https://tonytubo.tv/streaming/max-win-da-record-alla-kill-em-all",
+    "https://tonytubo.tv/streaming/max-win-sfiorata-alla-magicians-secrets",
+    "https://tonytubo.tv/streaming/max-win-starlight-christmas",
+    "https://tonytubo.tv/streaming/moltiplicatori-impazziti-al-crazy-time",
+    "https://tonytubo.tv/streaming/partita-da-max-win-alla-sugar-rush",
+    "https://tonytubo.tv/streaming/partita-fortunata-alla-juicy-fruits",
+    "https://tonytubo.tv/streaming/primo-video-al-dragonara-di-ciro-guardiola",
+    "https://tonytubo.tv/streaming/proviamo-a-sbancare-al-casino-di-malta-tra-book-e-golden-ark",
+    "https://tonytubo.tv/streaming/proviamo-a-spaccare-le-novita-al-dragonara-e-book-classiche",
+    "https://tonytubo.tv/streaming/proviamo-a-spaccare-tutto-con-start-da-e5000-al-dragonara",
+    "https://tonytubo.tv/streaming/proviamo-la-book-of-skull-e-le-classiche-book-al-dragonara",
+    "https://tonytubo.tv/streaming/proviamo-le-novita-al-dragonara-e-book-of-ra",
+    "https://tonytubo.tv/streaming/rotta-la-sugar-rush-1000-con-acquisti-solo-a-max-bet",
+    "https://tonytubo.tv/streaming/sara-max-win-alla-henry-calves-of-steel",
+    "https://tonytubo.tv/streaming/sessione-da-big-win-alla-book-of-ra-magic",
+    "https://tonytubo.tv/streaming/sessione-da-brividi-al-dragonara",
+    "https://tonytubo.tv/streaming/sessione-devastante-al-dragonara-con-ciro-guardiola",
+    "https://tonytubo.tv/streaming/sessione-di-big-win-al-casino-di-malta",
+    "https://tonytubo.tv/streaming/sessione-di-big-win-pazzesche-al-dragonara",
+    "https://tonytubo.tv/streaming/sessione-interessante-al-dragonara-alle-book",
+    "https://tonytubo.tv/streaming/sessione-perfetta-o-quasi-alla-royal-potato",
+    "https://tonytubo.tv/streaming/sessione-spettacolare-alla-esqueleto-explosivo-2",
+    "https://tonytubo.tv/streaming/speciale-di-halloween-al-dragonara-con-ciro-guardiola-e-renato",
+    "https://tonytubo.tv/streaming/spettacolo-al-dragonara",
+    "https://tonytubo.tv/streaming/spettacolo-alla-starlight-princess-pachi",
+    "https://tonytubo.tv/streaming/una-giocata-alla-nuova-dog-house-megaways",
+    "https://tonytubo.tv/streaming/una-partita-alla-gates-of-olympus-2500-e-pine-of-plinko",
+    "https://tonytubo.tv/streaming/una-partita-alla-nuova-reactoonz-blitzways",
+    "https://tonytubo.tv/streaming/vincita-spettacolare-alla-fortune-of-olympus",
+    "https://tonytubo.tv/video-category/casino",
+    "https://tonytubo.tv/video-category/extra",
+    "https://tonytubo.tv/video-category/live-show",
+    "https://tonytubo.tv/video-ondemand"
+  ],
+  "video_asset_urls": [],
+  "provider_iframe_domains": {
+    "www.googletagmanager.com": 8,
+    "chat.webvideocore.net": 2
+  },
+  "asset_domains": {
+    "embeds.iubenda.com": 8,
+    "tonytubo.tv": 445,
+    "www.googletagmanager.com": 8,
+    "play.webvideocore.net": 2,
+    "cdn.iubenda.com": 8,
+    "meet.jit.si": 2,
+    "fonts.googleapis.com": 30
+  },
+  "technology_signals": [
+    "Divi",
+    "Elementor",
+    "Google Analytics",
+    "Google Tag Manager",
+    "Iubenda",
+    "WordPress REST API endpoint responds",
+    "WordPress REST API reference",
+    "WordPress generator",
+    "wp-content",
+    "wp-includes"
+  ],
+  "public_endpoint_probes": {
+    "robots.txt": {
+      "requested_url": "https://tonytubo.tv/robots.txt",
+      "url": "https://tonytubo.tv/robots.txt",
+      "status": 200,
+      "headers": {
+        "content-type": "text/plain; charset=utf-8",
+        "cf-ray": "a62cfbddec6e6969-DFW",
+        "cache-control": "max-age=14400",
+        "server": "cloudflare"
+      },
+      "bytes_read": 2788,
+      "truncated": false,
+      "error": null,
+      "sample": "# As a condition of accessing this website, you agree to abide by the following\n# content signals:\n\n# (a)  If a Content-Signal = yes, you may collect content for the corresponding\n#      use.\n# (b)  If a Content-Signal = no, you may not collect content for the\n#      corresponding use.\n# (c)  If the website operator does not include a Content-Signal for a\n#      corresponding use, the website operator neither grants nor restricts\n#      permission via Content-Signal with respect to the corresponding use.\n\n# The content signals and their meanings are:\n\n# search:   building a search index and providing search results (e.g., returning\n#           hyperlinks and short excerpts from your website's contents). Search does not\n#           include providing AI-generated search summaries.\n# ai-input: inputting content into one or more AI models (e.g., retrieval\n#           augmented generation, gr"
+    },
+    "sitemap.xml": {
+      "requested_url": "https://tonytubo.tv/sitemap.xml",
+      "url": "https://tonytubo.tv/wp-sitemap.xml",
+      "status": 200,
+      "headers": {
+        "content-type": "application/xml; charset=UTF-8",
+        "cf-ray": "a62cfbe10e846969-DFW",
+        "server": "cloudflare"
+      },
+      "bytes_read": 796,
+      "truncated": false,
+      "error": null,
+      "sample": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<?xml-stylesheet type=\"text/xsl\" href=\"https://tonytubo.tv/wp-sitemap-index.xsl\" ?>\n<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><sitemap><loc>https://tonytubo.tv/wp-sitemap-posts-page-1.xml</loc></sitemap><sitemap><loc>https://tonytubo.tv/wp-sitemap-posts-ajde_events-1.xml</loc></sitemap><sitemap><loc>https://tonytubo.tv/wp-sitemap-posts-vidmov_video-1.xml</loc></sitemap><sitemap><loc>https://tonytubo.tv/wp-sitemap-taxonomies-post_tag-1.xml</loc></sitemap><sitemap><loc>https://tonytubo.tv/wp-sitemap-taxonomies-event_type-1.xml</loc></sitemap><sitemap><loc>https://tonytubo.tv/wp-sitemap-taxonomies-vidmov_video_category-1.xml</loc></sitemap><sitemap><loc>https://tonytubo.tv/wp-sitemap-users-1.xml</loc></sitemap></sitemapindex>\n"
+    },
+    "wp-sitemap.xml": {
+      "requested_url": "https://tonytubo.tv/wp-sitemap.xml",
+      "url": "https://tonytubo.tv/wp-sitemap.xml",
+      "status": 200,
+      "headers": {
+        "content-type": "application/xml; charset=UTF-8",
+        "cf-ray": "a62cfbe41db06969-DFW",
+        "server": "cloudflare"
+      },
+      "bytes_read": 796,
+      "truncated": false,
+      "error": null,
+      "sample": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<?xml-stylesheet type=\"text/xsl\" href=\"https://tonytubo.tv/wp-sitemap-index.xsl\" ?>\n<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><sitemap><loc>https://tonytubo.tv/wp-sitemap-posts-page-1.xml</loc></sitemap><sitemap><loc>https://tonytubo.tv/wp-sitemap-posts-ajde_events-1.xml</loc></sitemap><sitemap><loc>https://tonytubo.tv/wp-sitemap-posts-vidmov_video-1.xml</loc></sitemap><sitemap><loc>https://tonytubo.tv/wp-sitemap-taxonomies-post_tag-1.xml</loc></sitemap><sitemap><loc>https://tonytubo.tv/wp-sitemap-taxonomies-event_type-1.xml</loc></sitemap><sitemap><loc>https://tonytubo.tv/wp-sitemap-taxonomies-vidmov_video_category-1.xml</loc></sitemap><sitemap><loc>https://tonytubo.tv/wp-sitemap-users-1.xml</loc></sitemap></sitemapindex>\n"
+    },
+    "wp-json/": {
+      "requested_url": "https://tonytubo.tv/wp-json/",
+      "url": "https://tonytubo.tv/wp-json/",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=UTF-8",
+        "cf-ray": "a62cfbe6fd1d6969-DFW",
+        "server": "cloudflare"
+      },
+      "bytes_read": 300000,
+      "truncated": true,
+      "error": null,
+      "sample": "{\"name\":\"Tony Tubo TV | WEB TV Streaming\",\"description\":\"Tony Tubo TV | WEB TV Streaming\",\"url\":\"https:\\/\\/tonytubo.tv\",\"home\":\"https:\\/\\/tonytubo.tv\",\"gmt_offset\":1,\"timezone_string\":\"Europe\\/Rome\",\"page_for_posts\":0,\"page_on_front\":3003,\"show_on_front\":\"page\",\"namespaces\":[\"cmb2\\/v1\",\"oembed\\/1.0\",\"wp-toolkit\\/api\",\"akismet\\/v1\",\"iubenda-cookie-law-solution\\/v1\",\"redirection\\/v1\",\"sweep\\/v1\",\"elementor-mcp-composer\\/v1.0.22\",\"elementor-one\\/v1\",\"wp-statistics\\/v2\",\"google-site-kit\\/v1\",\"elementor\\/v1\\/documents\",\"elementor\\/v1\",\"elementor-ai\\/v1\",\"elementor\\/v1\\/feedback\",\"eventon\\/v1\",\"evo-admin\",\"code-snippets\\/v1\",\"mcp\",\"wp\\/v2\",\"wp-site-health\\/v1\",\"wp-block-editor\\/v1\",\"wp-abilities\\/v1\"],\"authentication\":{\"application-passwords\":{\"endpoints\":{\"authorization\":\"https:\\/\\/tonytubo.tv\\/wp-admin\\/authorize-application.php\"}}},\"routes\":{\"\\/\":{\"namespace\":\"\",\"methods\":[\"GET\"],\"endpoints"
+    },
+    "feed/": {
+      "requested_url": "https://tonytubo.tv/feed/",
+      "url": "https://tonytubo.tv/feed/",
+      "status": 200,
+      "headers": {
+        "content-type": "application/rss+xml; charset=UTF-8",
+        "cf-ray": "a62cfbed59e5c0f2-DFW",
+        "last-modified": "Mon, 30 Nov 2026 15:14:12 GMT",
+        "server": "cloudflare"
+      },
+      "bytes_read": 1096,
+      "truncated": false,
+      "error": null,
+      "sample": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmlns:wfw=\"http://wellformedweb.org/CommentAPI/\"\n\txmlns:dc=\"http://purl.org/dc/elements/1.1/\"\n\txmlns:atom=\"http://www.w3.org/2005/Atom\"\n\txmlns:sy=\"http://purl.org/rss/1.0/modules/syndication/\"\n\txmlns:slash=\"http://purl.org/rss/1.0/modules/slash/\"\n\t>\n\n<channel>\n\t<title>Tony Tubo TV | WEB TV Streaming</title>\n\t<atom:link href=\"https://tonytubo.tv/feed/\" rel=\"self\" type=\"application/rss+xml\" />\n\t<link>https://tonytubo.tv</link>\n\t<description>Tony Tubo TV &#124; WEB TV Streaming</description>\n\t<lastBuildDate>Mon, 30 Nov 2026 15:14:12 +0000</lastBuildDate>\n\t<language>it-IT</language>\n\t<sy:updatePeriod>\n\thourly\t</sy:updatePeriod>\n\t<sy:updateFrequency>\n\t1\t</sy:updateFrequency>\n\t<generator>https://wordpress.org/?v=7.1.5</generator>\n\n<image>\n\t<url>https://tonytubo.tv/wp-content/uplo"
+    }
+  },
+  "asset_fingerprints": [
+    {
+      "url": "https://cdn.iubenda.com/cons/iubenda_cons.js?ver=3.13.8",
+      "status": 200,
+      "bytes_read": 210,
+      "detected": [
+        "Iubenda"
+      ],
+      "error": null
+    },
+    {
+      "url": "https://embeds.iubenda.com/widgets/c901c013-6694-4191-acbf-4060ec265f11.js",
+      "status": 200,
+      "bytes_read": 62128,
+      "detected": [
+        "Google Analytics",
+        "Iubenda"
+      ],
+      "error": null
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Play:wght@400;700&&ver=1.0.0#038;display=swap",
+      "status": 200,
+      "bytes_read": 342,
+      "detected": [],
+      "error": null
+    },
+    {
+      "url": "https://fonts.googleapis.com/css?family=Noto+Sans:400,400italic,700|Poppins:700,800,900&subset=latin%2Clatin-ext&ver=5.1.2",
+      "status": 200,
+      "bytes_read": 1299,
+      "detected": [],
+      "error": null
+    },
+    {
+      "url": "https://fonts.googleapis.com/css?family=Roboto+Slab:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+      "status": 200,
+      "bytes_read": 2097,
+      "detected": [],
+      "error": null
+    }
+  ],
+  "errors": []
+}
