@@ -1,6 +1,10 @@
 name: TonyTubo public audit
 
 on:
+  push:
+    paths:
+      - "tonytubo-audit/**"
+      - ".github/workflows/tonytubo-audit.yml"
   workflow_dispatch:
   schedule:
     - cron: "23 5 * * 1"
