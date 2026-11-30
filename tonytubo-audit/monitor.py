@@ -172,7 +172,7 @@ def main():
     lines += ["","## Limiti","",
       "La scansione non può leggere fatture, piano commerciale, statistiche private, traffico mensile effettivo o spettatori simultanei.",
       "I segnali CMS/plugin sono indizi e vanno confermati con più evidenze.",""]
-    (OUT/"latest.md").write_text("\\n".join(lines),encoding="utf-8")
+    (OUT/"latest.md").write_text("\n".join(lines),encoding="utf-8")
     print(f"Audit completato: {len(pages)} pagine. Report salvati in reports/.")
 
 if __name__=="__main__": main()
